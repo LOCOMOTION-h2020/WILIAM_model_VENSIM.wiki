@@ -10,3 +10,4 @@
 1. The WILIAM scenarios
 1. [Versions and Interfaces of the WILIAM model](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Versions-and-Interfaces-of-the-WILIAM-model)
 1. Model transparency
+1. [Model availability](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-availability)
