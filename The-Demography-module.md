@@ -70,3 +70,5 @@ The main outputs of the Demography module are:
 * Stock of population and derived aggregations
 
 # References
+* Abel, G. J., & Cohen, J. E. (2022). Bilateral international migration flow estimates updated and refined by sex. Scientific Data, 9(1), 173. https://doi.org/10.1038/s41597-022-01271-z
+* United Nations. (2023). United Nations database. https://data.un.org
