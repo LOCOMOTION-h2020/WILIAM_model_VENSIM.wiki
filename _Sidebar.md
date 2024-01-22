@@ -1,4 +1,4 @@
-1. The WILIAM model
+1. 
 1. The Demography module
 1. The Economy module
 1. The Energy module
