@@ -63,7 +63,7 @@ The Demography module is useful to observe future trends of population distribut
 * Life expectancy at birth: this policy target defines the life expectancy at birth for the future in regions. Values are based on the historical period (2005-2020). SELECTION: minimum LEAB (1), average (2), or maximum (3). In the model there is a SWITCH (SWITCH DEM LIFE EXPECTANCY AT BIRTH) to choose between (0) exogenous pathway and (1) endogenous feedbacks for life expectancy at birth.
 * Migrations: this policy target activates (1) or deactivate (0) the existence of international bilateral migration flows for the future. Default included data from (Abel & Cohen, 2022), but they may be changed.
 
-# key outputs
+# Key outputs
 The main outputs of the Demography module are:
 * Births and deaths.
 * Net emigration flows by region.
