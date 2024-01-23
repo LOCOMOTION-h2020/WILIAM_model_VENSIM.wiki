@@ -41,6 +41,81 @@ Figure: Structure and main parts of the Climate module.
 Finally, five tipping points are also assessed in the Climate Module, with increasing probabilities depending on the temperature increase in future climate. Specifically, the Atlantic Meridional Overturning Circulation (AMOC) weakening is a tipping point that can be activated and has impacts in regional temperature changes in the northern hemisphere, with low probability. The other modelled tipping points are the Melt of the Greenland Ice Sheet, the Disintegration of the West Antarctic Ice Sheet, the Dieback of the Amazon Rainforest and the Shift to a more persistent El Niño Southern Oscillation. On the other hand, the permafrost tipping points whose effects will feed directly into the carbon and methane cycles is by default deactivated due to its uncertainty. 
 
 # Methodological approach
+Although the emissions entering into the Climate module of WILIAM are at regional scale, it is necessary to mention that the climate module is at global scale. The GHG cycles, the radiative forcing, and the energy balance that allow to calculate the impact of the radiative forcing in the mean temperature change, need to be modelled at global level. In this sense, the main climate variables obtained are at global level. However, when dealing with the modelling of climate change impacts, it was detected the need for downscaling (or distribution among the regions) the global climate variables obtained, and specifically the temperature change, to represent better the different climates and therefore unequal distribution of the impacts of climate change among global regions.
+
+The main equations used in the Climate module, and specifically, for obtaining key climate variables, are the following:  
+
+**The main and general equation for introducing the emissions and modelling GHG cycles is the following:**
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/e2415fee-8c60-46ef-82a4-ead0345d5c3b)
+
+Where GHG_conc (Mtons) is the GHG concentration in the atmosphere (mass of the gas in the atmosphere), which depends on the natural and anthropogenic emissions (Mtons/Year), and the uptake of the gas  (GHGuptake,in Mtons/Year) which depends on the time constant for each GHG.
+
+For the global carbon cycle, the main equations are the following two equations:
+
+* The net primary productivity in the global biomass, which reflects the carbon uptake from the atmosphere by the biomass:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/9af10c51-c88f-4289-be0e-7f30b30c537c)
+
+  Where NPP0 is the reference Net Primary Production, βb is the bio stimulation coefficient and Ca,0 is the reference C in atmosphere (preindustrial).
+
+* The concentration of carbon in the atmosphere, considering the fluxes of carbon that interact with the atmosphere carbon pool, including the uptake by the biomass and the ocean: 
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b0001e54-ec0e-4134-bcdd-46a3814dc634)
+
+  Where C_conc (GtC) is the concentration of carbon in the atmosphere, which dependes on 1) the emissions of carbon (total anthropogenic emissions, emissions due to CH4 oxidation, the flux of carbon from biomass to atmosphere, the flux from hummus to atmosphere, and the carbon emissions from permafrost), and 2) the carbon uptake by sinks (by the biomass and the ocean).
+
+**The main equations for modelling specific output climate variables are the following:**
+
+* Sea level rise depends on global mean temperature change (main output of the climate module):
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b70573e4-fa0a-4340-a64d-2326abeea68b)
+
+Where, Equilib.change(sea level) is the equilibrium change in sea level, and Sensitivity(SRL to T)  is the sensitivity of sea level rise rate to temperature change.
+
+* Ocean acidification, which also depends on the global mean temperature change:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/f3dcabd7-a230-4d5e-950c-d692e715fc90)
+
+Where, α, β, γ, δ are “pH constants” for the function that estimates pH based on CO2 concentration.
+
+Finally, as explained before, the temperature change has been distributed among WILIAM political regions to better quantify climate change impacts:
+
+* Regionalization of climate variables: In this submodule, we included the equation:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/955b49ac-869f-46f9-bc75-e9ed93727cc9)
+
+Where used ΔTceg(°C) represents the Temperature change by region and climate, b represents the slope values shown in Table 13 of the Deliverable 6.3 (Pastor et al., 2021) and ΔTworld(°C) is the World temperature change.
+
+Therefore, we also performed the following equation:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/095ba176-411f-4f36-ac73-e3c6476abede)
+
+Where ΔTreg is the Temperature change by region, computed as the sum of the respective climatic zones percentage (Climate) versus the result of the previous equation. Climate percentages for each Locomotion Region are described in Table 2 of Deliverable 6.3 (Pastor et al., 2021). 
+
+**Finally, the main equations for the modelling of biophysical climate change impacts are the following:**
+
+The main equation for modelling the climate change impacts on forest are the following:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/9c928a7e-bf0c-4170-bf80-8a09a5b1ff36)
+
+Where NPP(kg/ha·año) represents the Net Primary Productivity value of each type of forest. The coefficients a, b, c, a1, b1 are the adjusted values obtained by regression and calibration procedures for each region and type of forest. T is the regional temperature value in degrees Celsius for each region and ∆〖CO〗_2 is the global change in the concentration of carbon dioxide (in ppm). 
+
+The main equation for modelling the climate change impacts on crop yields is the following:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/88aad478-c88f-4e5f-8599-cf9b6b6a46b8)
+
+Where Crop_yield(kg/ha) represents the crop yield for different crop types affected by temperature change, while Crop_yield_reference is the reference crop yield. The coefficients a1, a2, b1, b2 are the adjusted values obtained by regression and calibration procedures. T is the change in temperature, and ∆CO2 is the global change in the concentration of carbon dioxide (ppm), which refers to the same reference year of the Crop_yield_reference.
+
+The main equation for modelling the climate change impacts on land due to sea level rise based on (Roson & Sartori, 2016) is the following:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/cd38c454-dbe7-4cd1-8b20-549982bb03dc)
+
+Where LRT_i is the percent of agricultural land lost for the sea level rise in each country “I” (ha), and LR_i is the effective percent of land change per meter of sea level rise (ha/m) 
+
+
+
+
  
 # Data sources
 Most relevant data of the Climate module is described in the following points. Specially the data collected are from 2005 and 2020 intervals:
@@ -76,3 +151,6 @@ The most relevant outputs of the Climate module are as follows:
 * Temperature change by region and climate; and Temperature change by region, both in degrees Celsius (°C)
 
 # References
+* European Commission. (n.d.). EDGAR - The Emissions Database for Global Atmospheric Research. Retrieved July 28, 2023, from https://edgar.jrc.ec.europa.eu/emissions_data_and_maps
+* Pastor, A., Capela Lourenço, T., Samsóm, R., Martín, E., Ferreras-Alonso, N., Ramos, I., Papagianni, S., Mediavilla, M., Miguel González, L. J., Parrado-Hernando, G., Reyes, L., & Oakes, R. (2021). LOCOMOTION Deliverable 6.3: Climate change impacts  and adaptation module. Delliverable 6.3 LOCOMOTION. https://www.researchgate.net/publication/353286611_Climate_change_impacts_and_adaptation_moduleRoson, R., & Sartori, M. (2016). Estimation of Climate Change Damage Functions for 140 Regions in the GTAP 9 Database. Journal of Global Economic Analysis, 1(2). https://doi.org/10.21642/jgea.010202af
+* Schaphoff, S., Von Bloh, W., Rammig, A., Thonicke, K., Biemans, H., Forkel, M., Gerten, D., Heinke, J., Jägermeyr, J., Knauer, J., Langerwisch, F., Lucht, W., Müller, C., Rolinski, S., & Waha, K. (2018). LPJmL4 - A dynamic global vegetation model with managed land - Part 1: Model description. Geoscientific Model Development, 11(4), 1343–1375. https://doi.org/10.5194/gmd-11-1343-2018
