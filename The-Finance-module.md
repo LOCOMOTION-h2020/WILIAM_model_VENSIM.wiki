@@ -40,7 +40,7 @@ Data for EU countries are from Eurostat: https://ec.europa.eu/eurostat/en/web/ma
 * Ratio of maximum annual loan payment over disposable income.
 * Maximum years to repay a loan.
 
-# key outputs
+# Key outputs
 * Households' capital stock
 * Households' financial assets
 * Households' financial liabilities
