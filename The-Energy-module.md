@@ -276,7 +276,7 @@ The most relevant outputs from the Energy module are as follows:
 * Hertwich, E. G., Gibon, T., Bouman, E. A., Arvesen, A., Suh, S., Heath, G. A., Bergesen, J. D., Ramirez, A., Vega, M. I., & Shi, L. (2015). Integrated life-cycle assessment of electricity-supply scenarios confirms global environmental benefit of low-carbon technologies. Proceedings of the National Academy of Sciences of the United States of America, 112(20), 6277–6282. https://doi.org/10.1073/pnas.1312753111
 * IEA. (2019). IEA World Energy Statistics and Balances. In World Energy Statistics and Balances (database). IEA/OECD.
 * IRENA. (2022). IRENA Data & Statistics. https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power Capacity and Generation/ELECCAP_2022_cycle2.px/
-* IPCC 2019
+* IPCC (2019). 2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories.
 * Jiang, Y., Yan, D., Guo, S., Hu, S., 2018. China Building Energy Use 2018.
 * Loulou, R., Remme, U., Kanudia, A., Lehtilä, A., & Goldstein, G. (2005). Documentation for the TIMES model. Energy Technology Systems Ananlysis Programme (ETSAP).
 * Lund, H., Thellufsen, J. Z., Østergaard, P. A., Sorknæs, P., Skov, I. R., & Mathiesen, B. V. (2021). EnergyPLAN – Advanced analysis of smart energy systems. Smart Energy, 1, 100007. https://doi.org/10.1016/j.segy.2021.100007
