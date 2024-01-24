@@ -240,5 +240,3 @@ The most relevant outputs of Land and Water module are as follows:
   * N2O (nitrous oxide) and CH4 (methane) emissions from livestock
 * LULUCF (Land Use, Land-Use Change and Forestry) emissions, i.e., emissions from land use and land use changes, including cropland and grassland management practices.
 
-
-# References
