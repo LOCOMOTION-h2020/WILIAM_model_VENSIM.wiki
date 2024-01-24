@@ -200,18 +200,169 @@ These parameters are used to compute government’s objectives in terms of GDP, 
 
 Once the target values for government deficit/surplus and revenue have been obtained, the total projected expenditure can be calculated as:
 
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/259cd87d-15e3-47f9-8c29-e92cfa4d8420)
+
+This variable will be used to calculate some of the components of the government expenditure.
 
 ### Government revenue
+Next, we describe the equations for the calculation of the different components of the government revenues.
+The first component of the government revenues is the ‘Taxes on products, receivable’. This component is linked to the intermediate and final demand of goods and services calculated in the consumption and production submodules. However, the link is not straightforward. First, the values reported in the IO model are in basic prices and, accordingly, the trade and transportation margins are not distributed. Second, the IO framework reports taxes net subsides. Third, due to statistical differences, the taxes net subsidies reported in the IO model do not always exactly match the taxes minus subsides on products from the Government Accounts.
+
+Taking these issues into consideration, the ‘Taxes on products, receivable’ are modelled as follows. First, the taxes net subsides on final and intermediate products are calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/6a0332ee-fce5-4b38-adbb-2b84718e63ad)
+
+As already mentioned, there are some statistical differences between the data in the IO and the data in the Government Accounts. This statistical difference is included in the model to keep the consistency between the two accounting frameworks. The term Taxes_products_Stat_diff_rt is an exogenous parameter that represents the difference between the total taxes net subsides on products reported in the Government accounts and the ones reported in the IO tables.
+
+Then, it follows that the taxes net subsides on products adjusted to Government accounts can be calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/04c8789d-8f88-4a0e-b048-c221400c9b63)
+
+Finally, taxes net subsides are split up, following exogenous structures:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/1d323daa-2653-4e7c-afe0-3bceaf9b6bd8)
+
+The next component of the government revenue is the ‘Other taxes and subsidies on production, receivable’. This component is calculated multiplying the gross output by country and industry from the IO model with the exogenous tax rate: 
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/cedbce4f-0c82-464d-b7aa-3ff738ed34fa)
+
+Similarly, taxes net subsides on production are calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/e4d28508-a09c-49bc-a520-621a27421948)
+
+The government property income is the product of the total stock of assets of the government and an exogenous interest rate:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/60201c75-3fb4-440e-9c00-a02599776e98)
+
+Next, ‘Current taxes on income, wealth etc.’ is calculated as the sum of the taxes on the lagged operating surplus from the production submodule, income received by each household (h) and their stock of assets:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b041d6e9-2ef0-4196-9cd5-23ad86f0cd58)
+
+Net social contributions are calculated as the sum of employers’ and households’ social contribution. Employers’ social contributions are obtained by multiplying the (gross) ‘Labour compensation’ by industry from the labour submodule times the exogenous rate of social contributions:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/1a1ba357-8bf6-455d-acdc-2ee6f3f50429)
+
+Finally, ‘Other Government revenue’ is calculated as a fixed share of total value added:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/2762e46c-a74c-4bfd-9cfa-3bebebf613a3)
+
+The total government revenue is the sum of the components of the Government Accounts:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/271b8904-4808-4b3a-9c63-88c2805572ce)
+
+Now, we can calculate the ratio of government revenue to GDP, which will be used to calculate the error in the next period as for:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/01f6cbbd-b6dc-4a74-a27a-ce30f4d8d720)
 
 ### Government expenditure
+The equations for the components of the Government expenditure are depicted below.
+
+Subsidies on products and production are calculated as: 
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/fc02fe3b-139e-40e7-9d38-2fb4964c798f)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/5ac75966-d41e-4410-b30f-66137413df4c)
+
+Total interest paid by the government is calculated by multiplying the total stock of debt at the beginning of the time step with the interest rate paid for debt:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/d1196523-7a0b-4395-897b-9bbd461ff813)
+
+The actual value of the total social benefits at the end of the period is calculated by multiplying the total number of retired people (from the socio-demographic module) and the unemployed people (product of active population from the socio-demographic module and unemployment rate) with the average (exogenous) annual benefit per person (exogenous):
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/afe1f563-51a1-4f8a-ba3e-bcbe88f6ac5a)
+
+The other expenditure categories (Final consumption expenditure; Gross fixed capital formation; Other current transfers, payable; and Other expenditure) are calculated following exogenous structures over total expected Expenditure:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/357b9d66-402b-4c2f-aeeb-3d3707f6aa80)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/6cb3d529-a64f-410a-aee4-5765920c1b7d)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/c6220080-af38-400c-9324-ea38d9d17c6c)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/1703316f-6b46-4d7d-afaf-b0038146a5d0)
+
+The government final consumption expenditure and gross fixed capital formation are split up by function according to the exogenous COFOG structures:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/7ed7304e-a815-4765-bbf1-793ffc0165ea)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/3d702592-c422-4bc9-a591-01aa700b9b87)
+
+Where the subscript g denotes the COFOG categories.
+
+These two variables are transformed into final demand by industry (in purchaser prices) using exogenous bridge matrices matrix:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/1639f10d-1059-4a1c-ae49-84ee35f0b6e1)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/c0138781-af16-4f23-9964-2c424614cd24)
+
+Note that government investment is part of the vector of total investment (〖Final_demand_PP〗_(ri,GFCF)), which includes both private and public investment. The last two equations will be further transformed into vectors of final demand in real terms and basic prices.
+
+Finally, the actual (i.e., not projected) value of total government expenditure at the end of the period is the sum of the components of the government accounts calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/8f125b20-316a-4790-9aa5-5e2fe85e4bbe)
 
 ### Total government revenue, expenditure and balance
+The difference between the total government revenue and the total government expenditure gives the actual government deficit/surplus at the end of the period (i.e., ‘Net lending (+)/Net borrowing (-)’)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/a1aa523a-590b-46d6-af2f-818f1bb902c7)
+
+ The ratio government deficit/surplus to GDP, used to calculate the error in the next period, is:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/bfc3269b-5a9b-49f6-9641-314cad207531)
+
+The Government balance is transformed into the change in the stock of gross debt by adding ‘Net acquisition (+) of financial assets’, ‘Total adjustments’, and ‘Statistical difference’. The ‘Net acquisition (+) of financial assets’ variable comes from the financial module, while the ‘Total adjustments’ and ‘Statistical difference’ are set exogenously:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/67fb7e1d-38ec-4fc2-9fc8-32d316216f87)
+
+Finally, the resulting stock of government debt at the end of the period is calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/96ad7c9e-abfe-4afa-b74a-f7d9c87ee98f)
+
+This variable will be used in the next period to calculate interest payments.
 
 ## The production/firms submodule
 
 ### The input-output quantity model
+The starting point of the IO quantity model are the equations describing the IO loop between production and demand in the quantity model:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/0c0ca332-2402-41ad-b97c-42aef7dcbe7e)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/cd540dbf-a9bd-4eb3-818b-522cfebe07fe)
+
+These equations are solved using the Leontief Inverse matrix.
+
+On the one hand, the IO model computes the real output (i.e., output in constant prices of 2015) of non -energy industry k of region r in year t as the sum of the domestic intermediate and final demand of its products plus its exports. On the other hand, it computes the total (i.e., domestic plus imported) intermediate inputs produced by the non-energy industry k required by industry j of region r to satisfy its demand being Exo_A_matrix_rijt the matrix of technical coefficients whose element a_rijt represents the inputs of products from industry i required by industry j of region r to produce one unit of output. The elements of this matrix are exogenous except for the case of the demand of products from energy-related industries, for which these coefficients are endogenously calculated from the link with the bottom-up with the energy module. Note that these equations do not compute the output of energy industries and the intermediate demand of energy inputs. The calculation of these variable is described in section where we show the link with the bottom-up energy module.
 
 ## International trade submodule
+The variable Final_demand_domestic_BP_real_rict, represents the domestic final demand final demand at basic prices (BP) in real terms by final demand category c, and it is calculated as (*5): 
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/08f49442-5bcf-430f-8b82-49a42a5ab12f)
+
+Where Final_demand_BP_real_ict is the total (i.e., domestic and imported) final demand at basic prices (BP) in real terms, which components are:
+* Final_demand_BP_real_(ri,HFCE,t) household consumption, is a function of income, wealth and prices.
+* Final_deman_BP_real_(ri,NPISH,t) consumptions of Non-profit institutions serving households prices (exogenous)
+* Final_demand_BP_real_(ri,GGFC,t) government consumption Final_demand_BP_real_(ri,GFCF,t) gross fixed capital formation (endogenous).
+* Final_demand_BP_real_(ri,INVNT,t) Change in inventories and valuables (exogenous).
+
+The variable Import_shares_rict represents the share of the final demand that is satisfied with imported goods which is derived from the Armington elasticities calculated for final demand and intermediate products (see Deliverable 4.5) and is calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/7376e64e-f760-4476-b449-73989ab1b4f4)
+
+The domestic intermediates are calculated analogously to the final demand.
+
+The imported final and intermediate demand is defined as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/37b6cb8d-badb-4d8e-adaf-a16a23c98b0e)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b6d9dc23-95fe-4104-b935-99f7fe0621e3)
+
+Where Import_origin_shares_srit origin shares of trade the trade structure by origin of the base year. 
+
+Finally, the exports of each region r are calculated as the sum of the imports of all the other regions s from region r:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/0d1a271a-cba6-4bcb-adb6-1ac4a42369a8)
+
+*5 - Annex 1 of Deliverable 4.6 shows the equations for the transformation of the final demand from real to nominal terms and from basic to purchaser’s prices.
 
 ## Labour submodule
 
