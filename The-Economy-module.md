@@ -123,7 +123,7 @@ where Constant_Total_PassengerKm_rh, Beta_Total_PassengerKm_1_rh,  Beta_Total_Pa
 
 where Share_Transport_mode_rhmt refers to the shares of each mode m of transport in total pkm demand and Price_Transport_mode_rhmt denotes prices per pkm for each of the modes of transport (*2).
 
-The total transportation demand is passed to the bottom-up transportation module which computes, among other variables, the demand of public transportation by mode (PassengerKm_Public_transport_rhmt, in million pkm) and the physical energy use for private transportation by fuel (Phy_Energy_Private_transport_rhft, in TJ). These variables are then used by the economic module to compute the expenditure in fuel for private transportation and the expenditure in public transportation. The fuel input by type for private transportation coming from the transport submodule (Phy_Energy_Private_transport_rhftf), is transformed into expenditure in current prices (Consumption_Private_Transport_rhft, in million $) using a set of implicit prices that convert physical energy use into real expenditure (Price_Implicit_Private_transport_rft, in (mill $)⁄TJ) and the price indexes of the different fuels calculated in the production submodule (Price_Private_transport_rft):
+The total transportation demand is passed to the bottom-up transportation module which computes, among other variables, the demand of public transportation by mode (PassengerKm_Public_transport_rhmt, in million pkm) and the physical energy use for private transportation by fuel (Phy_Energy_Private_transport_rhft, in TJ). These variables are then used by the economic module to compute the expenditure in fuel for private transportation and the expenditure in public transportation. The fuel input by type for private transportation coming from the transport submodule (Phy_Energy_Private_transport_rhftf), is transformed into expenditure in current prices (Consumption_Private_Transport_rhft, in million $) using a set of implicit prices that convert physical energy use into real expenditure (Price_Implicit_Private_transport_rft, in (mill Dollars)⁄TJ) and the price indexes of the different fuels calculated in the production submodule (Price_Private_transport_rft):
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/47642f92-b4c1-4e37-b7b4-1c3e74129d1d)
 
@@ -295,7 +295,7 @@ These two variables are transformed into final demand by industry (in purchaser 
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/c0138781-af16-4f23-9964-2c424614cd24)
 
-Note that government investment is part of the vector of total investment (〖Final_demand_PP〗_(ri,GFCF)), which includes both private and public investment. The last two equations will be further transformed into vectors of final demand in real terms and basic prices.
+Note that government investment is part of the vector of total investment (Final_demand_PP_(ri,GFCF)), which includes both private and public investment. The last two equations will be further transformed into vectors of final demand in real terms and basic prices.
 
 Finally, the actual (i.e., not projected) value of total government expenditure at the end of the period is the sum of the components of the government accounts calculated as:
 
