@@ -404,16 +404,159 @@ Finally, unemployment rate is calculated as:
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/f3d58106-eca0-4e36-be98-732fcf8577a7)
 
 ### Value added, gross domestic product and net domestic product
+The value added by industry in nominal terms is calculated as the difference between the output minus the intermediate demand and the net taxes on intermediate products:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/1af0beee-f7d7-4a62-adb3-9090fcbd0834)
+
+The gross operating surplus is calculated by subtracting the taxes on production and labour compensation from value added:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/d0af9c1d-a48d-451c-9248-c5b6b73d9d9b)
+
+Finally, we can compute nominal and real Gross Domestic Product (GDP) as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/4a1724d5-d419-474a-bfd1-4b76cb3ab250)
+
+The GDP in real terms is calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b12b97fd-390b-454c-9d64-c7590bb4d535)
+
+ Where Net_Taxes_products_real_rict are the net taxes on products in real terms which are calculated using the tax rates of the base year (t=0):
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/a4128f3d-7506-4838-a603-71fae7091ba4)
+
+In addition, by subtracting the consumption of fixed capital from the real GDP, we obtain the Net Domestic Product in real terms:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/2b2d3385-7c3d-4428-843d-0e4a48b18d09)
+
+In the context of damages caused by climate change and the impact of mitigation and adaptation policies, this variable can be seen as an alternative to GDP for measuring the aggregate economic impact of different change scenarios, since it considers the losses in the stock of capital due to climate change and, therefore, comprises some wealth and welfare impacts. 
 
 ### Gross fixed capital formation and capital stock
+This section introduces the new specification for the gross fixed capital formation (GFCF) or investment (for simplification) and the stock of capital. In particular, the WILIAN model goes a step beyond MEDEAS by 1) improving the calculation of the GFCF by industry (*6), 2) linking this variable to the vector of GFCF by product of the final demand of the IO framework, and 3) introducing explicitly the stock of capital as part of the production process.
+
+The starting point of the calculation of GFCF is the capital stock it needs (long-term optimal stock):
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/ae7ad347-939d-41bf-8ad2-60ad818b62fb)
+
+The equation of (actual) capital accumulation in real terms is explicitly defined as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/f9966325-de62-4f61-819d-f5d6dc263119)
+
+where GFCF_PP_real_rit is the real gross fixed capital formation in purchaser’s prices and Consumption_fixed_capital_real_(rit-1) is the consumption of fixed capital in the previous period calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/7597f1fc-8125-4629-b143-e90c58ad022e)
+
+Damage caused by climate change at first reduces the capital stock and can be offset in the next period through capital formation. Therefore, the investment behaviour in WILIAM is specified as in ‘stock adjustment’ models. These 'stock adjustment' models are dynamically specified for the capital stock, i.e., ∆Capital_stock_real_rit is a function of a 'stock adjustment' term: Exo_Capital_stock_adjustment×[Capital_stock_real_(ri t)^*-logCapital_stock_real_rit ] with Exo_Capital_stock_adjustment>0. This term works similar to an 'error correction' model. Since Capital_stock_rit includes the effect of capital consumption due to damages Capital_Damage_CC_it, the term of 'stock adjustment' also determines to what extent the investment compensates these capital stock losses caused by damages. Therefore, the parameter Exo_Capital_stock_adjustment captures both the effects of low capital utilization and damage from climate change. Thus, we can specify an investment equation that contains the ‘stock adjustment’:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/1d171885-10a0-47ed-9c72-138b3d50a232)
+
+Note that for some energy sectors the GFCF is calculated from the bottom-up physical models. In particular, the investment in the different power producing industries is calculated using data from the capacity expansion (MW) computed in the energy submodule, which is transformed into monetary terms. Also, in the case of government GFCF is calculated in the government submodule.
+
+The real GFCF by industry calculated is transformed into a vector of GFCF by type of product using a set of transformation matrices estimated using data from EUROSTAT and EUKLEMS. These matrices show the structure (i.e., type of investment goods) of the GFCF of each investing industry (excluding Government investment). The real GFCF by type of investment good in purchaser’s prices is:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/9e95ca36-3ca1-4547-98d8-394b592e75ff)
+
+These vectors of investment will be further transformed into a vector of final demand in basic prices Final_demand_BP_real_(ri,GFCF,t) and linked to the IO model.
+
+The price of GFCF of each (investing) industry is calculated as the product of the deflator at purchaser’s prices and the matrix of investment structure:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b6bd3146-bf64-4953-b355-4f3ec7609fd4)
+
+Finally, the capital stock is calculated as follows:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/aa4cc837-6140-490a-9341-6a2cb93735aa)
+
+*6 - In principle, the link between GFCF by industry and the vector of GFCF was intended to be solved by estimating the sectoral GFCF independently from the IO framework, undertaking an analysis based on the microdata provided by the database ORBIS. This proposal has not been taken into account in the end, because a better option was found in the course of the development of the model. This option not only permits to know the GFCF by sector, but also the composition of this variable in terms of types of investment goods.
 
 ### The input-output price model and valuation (nominal/real terms, basic/purchaser prices)
+The price model includes a mark-up and the costs of capital, labour, intermediate consumption (domestic and imported), and taxes. The capital cost contains the consumption of fixed capital per unit of output. This is defined by the two capital consumption rates (depreciation and damages) and the industry capital formation price index (Price_GFCF_ri) defined through the investment matrix. For the case of labour, the price equation also reflects the effect of CC on productivity (L_damage_CC_rate(T)_rit). The general expression of the price equation (*7) is:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/79ecf5af-0a19-449d-b28e-8d940eef4dbd)
+
+This equation is used to calculate the output prices of all the sectors in WILIAM except the sectors related to material extraction, for which prices are calculated in the materials module.
+
+Prices are also used in the model to deflate variables (i.e., to transform variables expressed in nominal terms to real terms and vice versa). In addition, in the model two different valuation methods for final goods coexist:
+
+* The basic price is the amount receivable by the producer from the purchaser for a unit of a good or service produced as output minus any tax payable, and plus any subsidy receivable, by the producer as a consequence of its production or sale. It excludes any transport charges invoiced separately by the producer.
+* The purchaser price is the amount paid by the purchaser, excluding any value added tax or similar tax deductible by the purchaser, in order to take delivery of a unit of a good or service at the time and place required by the purchaser. The purchaser price of goods includes any transport charges paid separately by the purchaser to take delivery at the required time and place.
+
+*7 - This is a simultaneous equation since the price is included in both the left- and right-hand sides. Thus, it has been adapted to be implemented in Vensim®.
 
 ### Link economy-energy
+This section describes the linkages between the economy and energy modules. Similar linkages are currently under development for the materials and land modules.
+
+As already pointed in previous sections, while non-energy input coefficients are exogenous, the energy-related intermediate consumption are endogenous and depend on the evolution of different variables calculated in the energy module. As a result, the matrix of technical coefficients is an hybrid between static coefficients for the demand of non-energy inputs and dynamic coefficients of the demand of energy inputs. This approach is particularly relevant for the overall consistency of the whole model, since it guarantees that changes in the energy sphere are reflected in the economic sphere and vice versa.
+
+In order to implement this approach, the 62 industries of the WILIAM sector have been separated into two different groups: 43 non-energy-related sectors (k) and 19 energy-related industries (see D4.2). The latter are classified into three categories: energy-extracting industries and industries supplying energy for transformation (e), industries transforming energy inputs into final energy (q) and by households (f). 
+The link between the economic and energy modules can be summarised in two steps (the chart in Annex 5, provides a simple graphical presentation of these linkages):
+
+1. The economic module computes the demand of final energy using energy intensities coming from the energy module. This demand of final energy is sent to the energy module.
+1. The energy module decides how the final energy is produced. In particular, the energy module calculates the transformation output of each energy-related industry, the inputs for transformation the primary energy production, and the own energy consumption of the energy industries. This information is passed to the economic module and linked to the different parts of the Economy module.
 
 #### From economy to energy
+Starting by the first stage, we differentiate two components in the demand of final energy: the intermediate demand by industries and the final demand by components of the final demand. This section only covers the demand of final energy for intermediate uses. The demand of final energy by the final demand (i.e., households) is described in the consumption submodule.
+
+The physical intermediate demand of final energy (in EJ) delivered by energy industry f to non-energy industry k is calculated as the product of the (monetary) output in real terms times the energy intensity:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b3f24b01-68a3-4dd9-9c57-b087cbae9a28)
+
+The Final_energy_intensity_rfkt is the energy demand of final energy delivered by industry f (e.g., mining of coal and lignite; extraction of peat) per unit of output of non-energy industry k. The products of the industries selling final energy are linked to the final energy categories reported in the energy balances.
+
+The final energy intensities of the different sectors and energy products (〖Final_energy_intensity〗_rfkt) are modelled in the energy module and can be computed from a bottom-up approach ( for those sectors with modelled end-use technological disaggregation) or from a top-down estimation (for the remaining sectors).
+
+The physical intermediate demand of final energy only includes the demand of non-energy sectors (it does not include the energy consumption of energy sectors: e.g., diesel in mining, electricity in power stations, self-consumption of oil distillates in refineries, etc.) and transformation inputs (*8) (e.g., coal in power plants, crude oil in refineries, etc.)).
+
+On the other hand, the monetary intermediate demand of final energy delivered by energy industry f to non-energy industry k is calculated as the product of the physical intermediate demand and the implicit price:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/24c99736-f8be-435a-b81a-3c102ed5657a)
+
+Price_implicit_2015_rfk are the implicit prices and is the ratio between the monetary and physical final energy demand in the base year (2015) and remain constant in the simulations. The implicit prices work as a conversion factor in the model and are used to convert monetary units, in real terms, to physical units and vice versa. Contrarily to implicit prices, market prices change during the simulations and respond to different factors such as scarcity, changes in production costs, taxes, etc.
+
+Finally, the monetary output of the industries selling final energy is calculated as the sum of the monetary intermediate demand of final energy, the domestic final demand from the household submodule and the exports:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/d587931a-ddd0-4f74-abff-f4df4a74181f)
+
+The monetary output of the industries selling final energy is linked to the total output (Output_real_rjt) and calculates the non-energy inputs required by the industries delivering final energy, given the final energy intensities calculated in the energy module.
+
+Note this procedure method allows endogenizing the final energy-related technical coefficients given that they are defined as Intermediate_demand_Mon_rfkt/Output_Mon_k.
+
+*8 - Following the terminology from the Eurostat Energy Balances: https://ec.europa.eu/eurostat/documents/38154/4956218/ENERGY-BALANCE-GUIDE-DRAFT-31JANUARY2019.pdf/cf121393-919f-4b84-9059-cdf0f69ec045.
 
 #### From energy to economy
+In the second step, the energy module calculates the transformation inputs (Input_Transf_rnpt) by type of energy (n: transformation input, p: transformation process) required to satisfy the final energy demand coming from the economic module. This information is passed to the economic module as follows.
+
+First, the physical inputs by energy type and transformation process coming from the energy module has to be converted into the industry classification of the economic module. This conversion results in the physical intermediate demand of energy by the industries transforming energy inputs into final energy:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/a616850b-ed37-4b36-9c0a-267f134bf3fa)
+
+Where Correspondence_Input_rnpeqt are correspondence matrices (i.e., matrices with ones and zeroes) of appropriate dimension used to convert the energy flows from the classification of the energy module to the classification of the economic module.
+
+Similarly, the physical own consumption of final energy by type and transformation process coming from the energy module has to be converted into the industry classification of the economic module. This conversion results in the physical intermediate demand of final energy by the industries transforming energy inputs into final energy:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/42169ed0-61d8-46d3-816f-2c3c6c901c8a)
+
+The physical intermediate demand of the industries transforming energy inputs into final energy is converted into monetary units using implicit prices:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/8352b4c5-8545-47c3-a770-41f44cbbfe47)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/270c3f60-3675-407b-9079-effa4f7c068e)
+
+In the above equation, q is the industry which demands (in this case transformation), e is the industry which supplies the energy to be transformed and f is the industry supply final energy for the own consumption of the energy transformation sector. 
+
+Again, this method allows endogenizing the energy-related technical coefficients given that they are defined as Intermediates_real_reqt/Output_real_rqt and Intermediates_real_rfqt/Output_real_rqt
+
+Finally, the output to the energy-extracting industries is the sum of the domestic intermediate demand of the industries transforming energy inputs into final energy, plus the direct sales of final energy products of the energy-extracting industries plus exports:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/e8394591-48fa-423f-8ef2-0b2b667175b3)
+
+The monetary output of the energy-extracting industries is linked to the total output (Output_real_rjt).
+
+The physical own consumption of final energy-extracting industries is calculated as
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/9518ddf8-1e07-4322-82be-6df53502b769)
+
+The physical intermediate demand of the energy-extracting industries is converted into monetary units using implicit prices:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b8872377-0b52-425c-8811-f617818ee768)
 
 # Data sources
 In this subsection specific data sources for calibration and validation processes of the module will be presented. 
