@@ -13,7 +13,7 @@ This is a space dedicated to document WILIAM model. You will be able to know mor
 1. [The Society module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Society-module)
 1. [The WILIAM scenarios](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-scenarios)
 1. [Versions and Interfaces of the WILIAM model](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Versions-and-Interfaces-of-the-WILIAM-model)
-1. Model transparency
+1. [Model transparency](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-transparency)
 1. [Model availability](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-availability)
 
 Use the sidebar to navigate between the different pages and contents.
