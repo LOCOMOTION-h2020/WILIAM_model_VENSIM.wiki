@@ -365,6 +365,43 @@ Finally, the exports of each region r are calculated as the sum of the imports o
 *5 - Annex 1 of Deliverable 4.6 shows the equations for the transformation of the final demand from real to nominal terms and from basic to purchaser’s prices.
 
 ## Labour submodule
+According to the concepts applied in national accounts, this primary distribution of income covers the components of labour compensation (which in WILIAM includes compensation of employees and mixed income), capital compensation and taxes less subsidies on products.
+
+Labour demand in number of hours is calculated on the basis of the relationship between real output and labour productivity by industry:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/29f8bcc3-b746-460a-b1eb-71dea96d588a)
+
+Where L_damage_CC_rate(T)_rit reflects the reduction in labour productivity due to climate change (see Deliverable 4.7) and Labour_productivity_rit is the labour productivity (exogenous).
+
+The labour compensation in nominal terms is then calculated by multiplying the wage per hour by the number of hours:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/55f73a6d-521e-4c64-aced-0914f4f12ad1)
+
+The wage equation defines for each industry i of each region 𝑟 the wages (per hour) as a function of the change in the aggregate consumer price PCP_rt, the change in the industry-level hour productivity Labour_productivity_rit, and the actual unemployment rate in relation to full employment rate:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/73747911-7536-49e8-9525-c0e02fce4d62)
+
+The average wage per hours is:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/3706c170-fc74-4c37-8f0b-250910a79df6)
+
+Employment by industry is caudated as the quotient between the total hours worked and the average hours worked per worker (exogenous):
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/66e70363-7a7d-4710-b017-57018b056a06)
+
+Total employment is calculated summing the employment over all industries:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/53e6f3f5-a4b6-4943-8a04-b03a1ea9347b)
+
+On the other hand, labour supply is a function of the working age population from the demographic module) and the participation rate: 
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/664faea8-1301-4f1c-9bb0-0d34108efdf8)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/c5242aa2-9f83-4855-a596-aab22ae75a39)
+
+Finally, unemployment rate is calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/f3d58106-eca0-4e36-be98-732fcf8577a7)
 
 ### Value added, gross domestic product and net domestic product
 
