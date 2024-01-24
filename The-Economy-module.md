@@ -43,15 +43,163 @@ This section describes the equations of the different submodules of the economic
 
 ## The household submodule
 
+In MEDEAS, households’ demand depended exclusively on their main source of income, wages (Capellán-Pérez et al., 2020). Nevertheless, other income sources or even wealth portfolios may affect households’ total final consumption expenditure. This issue can only be analysed in an approach that incorporates household heterogeneity, either by explicitly dealing with different household types or – if the data do not allow it – by a specification that implicitly considers household heterogeneity. 
+
+In the macroeconomic literature of the last decades, the most important aspect of household heterogeneity refers to the consumption reaction to transitory income changes. These differences in consumption propensities with respect to income and net assets explain differences in fiscal multipliers. In disaggregated models with input-output cores – either CGE or Macro-Econometric (ME) models – the heterogeneity of households implies that different income-to-consumption reactions plus socio-demographic characteristics like age can have an impact on the economic structure and the aggregate economic outcomes (Kim et al., 2013). Macroeconomic models have introduced different household types in terms of their reaction in consumption to transitory income shocks. That led to the distinction between “Current Income” (CI) and “Permanent Income Hypothesis” (PIH) households as – for example – in (Campbell & Mankiw, 1991) and (Auerbach & Gorodnichenko, 2012) or to the distinction between “savers” and “borrowers” as in (Eggertsson & Krugman, 2012). One line of research that explains empirical deviations from the PIH is the “buffer stock model” (C. D. Carroll, 1996; José Luengo-Prado, 2006). This strain of the literature emphasises income uncertainty and down payments for durables as specific savings motives that explain deviations in consumption behaviour from the pure PIH model. In addition, previous literature notes that total resources of households – “cash on hand” –  are the major driver of households’ consumption in both micro- and macro-economic applications (Jappelli & Pistaferri, 2014; Kratena et al., 2017). The concept of cash on hand generally measures total household resources as the sum of disposable income, net financial assets and housing stock. For modelling households in WILIAM we follow a similar philosophy.
+
+There are two blocks of equations in the household submodule. On the one hand, resource equations determine households’ disposable resources according to their economic situation. On the other hand, demand equations determine how much households spend on different goods and services depending on their resources and preferences. Households are modelled in all regions of WILIAM i.e., the EU-27 countries plus eight non-EU regions. Nevertheless, our approach distinguishes two different casuistries according to the number of household types (H) considered in each region. While the two approaches differ in the number of households considered, they are modelled using the same equations (both in structure and components), which ensures comparability of results across regions. In the following, we explain the main differences between the two approaches:
+
+**Household heterogeneity in a multiple households approach (H>1).**
+
+In these regions, households are explicitly modelled from a heterogeneous perspective, i.e., the number of household types considered is larger than one. In general, a total of 60 household typologies are modelled, representing the population by groups of interest, i.e., by urban/rural location, household composition and income level. Such a heterogeneity enables the model to capture macroeconomic (Fisher et al., 2020; Krueger et al., 2016), distributional (Böhringer et al., 2019) and environmental (Sommer & Kratena, 2017) asymmetry of effects, stemming from the existence of different propensities to consume across household typologies and countries (C. Carroll & Kimball, 1995; Jappelli & Pistaferri, 2014, 2020)). Moreover, in these regions, we account for changes in the weights of different types of households over time, which makes it possible to analyse, for example, the effects of changes in demographic composition (e.g., urbanisation), socio-economic shocks (e.g., increasing income inequality) or shifts towards climate-friendly behaviour (e.g., more households with environmentally sustainable consumption habits).
+
+**Household heterogeneity in a single household approach (H=1).**
+
+Unlike the previous approach, for these regions the modelling of households is less sophisticated and is based on a homogeneous approach, i.e., households are represented by a single representative household (the average household in society). For these cases, therefore, heterogeneous effects among households are not distinguished directly, but can be taken into account by assuming that only one share of total households reacts like CI households (Campbell & Mankiw, 1991)  by taking that into account in the aggregate consumption function, as laid down in (Sarantis & Stewart, 2003). These demand equations reflect the average reactions of consumers to shifts in their economic situation and preferences.
+In what follows, we describe the equations through which households make their consumption decisions, depending not only on disposable income but also on their economic stability reflected in terms of wealth (buffered by indebtedness) or the evolution of products’ prices. 
+
 ### Household income and wealth
+Households receive primary incomes from different sources that, once redistributed, determine their disposable resources either for consumption or saving. Thus, households’ disposable income (Disposable_income_rht) of a generic household h (with h=1,…,H) from region r (with r=1,…,R) in a given year t (with t=1,…,T) is defined through the following accounting identity:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/d26b951c-b2ba-4b34-8994-b129c782b560)
+
+where,
+* Number_HH_rht is the number of housholds by type and region.
+* Share_Labour_income_rhit, Share_Capital_income_rhit, Share_Social_benefits_rht are the share of Labour income (〖Labour_compensation〗_rit), operating surplus (Gross_Operating_surplus_rit), and social benefits (Social_benefits_rt) received by each household.
+* Exo_rate_Social_security_rit is the rate of social contributions.
+* Exo_Tax_rate_Operating_Surplus_rit, Exo_Tax_rate_Income_rht, and Exo_Tax_rate_Wealth_rht. are the taxz rates on the operating surplus, household income and wealth respectively.
+* Exo_HH_Assets_yield_rht is the yield of the assets owned by each household (HH_Assets_rht)
+* HH_Income_rht is the gross income by household and is calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/60e0211c-69f6-4af4-8c45-1d2da4bd4432)
+
+where, 
+* Net_wealth_rht is the net wealth by households computed in the financial module
+* Exo_Other_transfers_rht are other transfers received by households.
 
 ### Household consumption
+On the consumption side, one of WILIAM’s priorities is to model the heterogeneity of the propensity to consume of different types of households in different macroeconomic environments, depending on their preferences and available resources (disposable income and net wealth). Accordingly, the equations presented below aim at capturing – as much as possible – how such a heterogeneity across households affects the demand for goods. We deal with different dimensions of heterogeneity, as consumption is undertaken by several types of households, on the one hand, and split up into distinct categories and goods, on the other hand. This is accomplished by means of multiple interlinked equations that take into account the heterogeneous effects across households in different regions and, at the same time, also allow us to determine both total consumption and its distribution across goods (see Figure below).
+
+At the top level of Figure, we have a distinction between durable and non-durable goods. According to (Sarantis & Stewart, 2003), we can expect a relatively stable proportion of durable to non-durable expenditure in the mid-term. Therefore, total household consumption expenditure (Consumption_total_hrt) can be obtained as the sum of durable (Consumption_durable_hrt) and non-durable (Consumption_non_durable_hrt) consumption expenditure:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/8aeda7b3-db64-4cee-9237-e5fe9cf07e53)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/168f7820-8ba6-4af6-bae7-6b6b7d3b27f0)
+
+Figure: Overview of household consumption in WILIAM.
 
 #### Consumption of durables
+There are three types of durable goods: housing services (Consumption_Housing_services_rht), appliances (Consumption_Appliances_rht) and vehicles (Consumption_Vehicles_rht), so that the consumption of durables is determined as follows:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/21e75027-d90c-4f03-b7cb-72ee09c38aab)
+
+The consumption of each of the components of durable consumption is calculated by multiplying their respective propensities to consume times the disposable income: 
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/478ce8b3-dbf8-484a-8b67-4d90db319d5b)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/5801a1de-6585-4e79-8e23-749c11388748)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/10dba01b-3f90-4bdc-b66c-5d5f04f4edae)
+
+Housing services include actual and imputed rents, as well as other costs for the maintenance and use of the dwelling. In this regard, it is worth clarifying why imputed rents are included as part of households’ consumption expenditure to avoid misinterpretation. National Accounts treat the rental value of the tenant-occupied housing and the imputed rental value of owner-occupied housing as an expenditure. This implies accounting for a hypothetical rent that owners would have paid if they were renting their housing to themselves. The underlying reason for that is to ensure comparability of macroeconomic measures over time and across countries with no distortions associated with fluctuating rental market activity. Moreover, housing services must be distinguished from investment in housing, considered gross fixed capital formation instead of consumption. Keeping these insights in mind, households’ propensity to consume of housing services is obtained as follows:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/4c81fb1d-0856-44fc-bc4f-7cf1a50aeaaf)
+
+where Constant_Housing_services_rh, Beta_Housing_services_1_rh, Beta_Housing_services_2_rh and Delta_buffer_rh are region- and household type-specific parameters. This specification is similar to that of appliances and vehicles. The first three are derived from econometric estimates and have the following interpretations: Constant_Housing_services_rh is a constant that captures different region and household type effects; Beta_Housing_services_1_rh is the income elasticity and Beta_Housing_services_2_rh stand for the wealth effect on expenditure (i.e., the effect whereby households’ consumption grows as the value of their assets – both dwelling and financial portfolios – increase). Wealth accumulation generates confidence in households about their present and future economic stability encouraging consumption, but this effect is softened by indebtedness. Hence, the parameter Delta_buffer_rht=(Housing_stock_rht+Financial_assets_stock_rht)/(Housing_stock_rht+Financial_assets_stock_rht - Loans_stock_rht) serves as a buffer to the wealth effect as households’ debts increase in relation to their assets. 
 
 #### Consumption of non-durables
+The consumption of non-durables (i.e., all those items excluded from the durable equations presented above) is determined as follows:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/aec6fbfd-95ad-48ce-ae1c-358c5da175a9)
+
+As shown in the previous Figure, non-durables are split up between energy and non-energy commodities. On the one hand, energy goods are modelled in a very detailed way by incorporating specific equations for different energy demands and connecting them with the energy module.
+For all transport related expenditures, i.e., the sum of fuel expenditure for private transport (Consumption_Private_transport_rht) and expenditure in public transport (Consumption_Public_transport_rht), consumption expenditure is derived in three steps. First, total demand for transportation in million passenger-kilometres (pkm) (Total_PassengerKm_hrt) is obtained from the following equation:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/5d8f54b8-799d-45b4-ae76-dfda8f89f7fb)
+
+where Constant_Total_PassengerKm_rh, Beta_Total_PassengerKm_1_rh,  Beta_Total_PassengerKm_2_rh are region and household type-specific parameters obtained from econometric estimates that have the following interpretations: Constant_Total_PassengerKm_rh is a constant that captures different region and household type effects; Beta_Total_PassengerKm_1_rh,  measures the elasticity of total pkm with respect to total expenditure on non-durables, being Price_Non_Durable_rht a price index for these products; and Beta_Total_PassengerKm_2_rh reports the price elasticity of demand for pkm. Note that Price_Transport_rht is a price derived from the weighted sum of the prices of each m mode of transport, such that:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/c1d05f5d-e0ec-4c37-86bf-6984c4f2215f)
+
+where Share_Transport_mode_rhmt refers to the shares of each mode m of transport in total pkm demand and Price_Transport_mode_rhmt denotes prices per pkm for each of the modes of transport (*2).
+
+The total transportation demand is passed to the bottom-up transportation module which computes, among other variables, the demand of public transportation by mode (PassengerKm_Public_transport_rhmt, in million pkm) and the physical energy use for private transportation by fuel (Phy_Energy_Private_transport_rhft, in TJ). These variables are then used by the economic module to compute the expenditure in fuel for private transportation and the expenditure in public transportation. The fuel input by type for private transportation coming from the transport submodule (Phy_Energy_Private_transport_rhftf), is transformed into expenditure in current prices (Consumption_Private_Transport_rhft, in million $) using a set of implicit prices that convert physical energy use into real expenditure (Price_Implicit_Private_transport_rft, in (mill $)⁄TJ) and the price indexes of the different fuels calculated in the production submodule (Price_Private_transport_rft):
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/47642f92-b4c1-4e37-b7b4-1c3e74129d1d)
+
+Similarly, public transportation by mode (PassengerKm_Public_Transport_rhmt) coming from the transport submodule is converted in expenditure in current prices:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/8603cb57-4ab7-45f6-a453-41fe289f7770)
+
+On the other hand, household energy demand for heating/cooling, lighting, appliances etc., is modelled at the level of the single energy categories f: solid fuels, liquid fuels, gas and electricity. The equations for these categories are analogous to the transport equation, but describe expenditure for energy as follows:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/73c4b5e2-3fe0-44a1-89b2-8e426996da6a)
+
+The price of the energy category (Price_HH_Energy_rft) and the efficiency of the building stock for heating (Efficiency_HH_Energy_rt) are both region-specific (*3). Energy expenditure in monetary units is transformed into physical units using implicit prices and prices from the production module.
+From the link between the energy module and the household submodule, we can arrive at the amount of money spent on energy and transportation (Consumption_HH_Energy_rhft, Consumption_Private_transport_rhft and Consumption_Public_transport_hrmt). Thus, it is possible to derive the total energy expenditure (Consumption_Non_Durable_Energy_rht) as the sum of all these parts:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/1b365b2f-6496-4deb-a8d3-e5402610efb6)
+
+Given the assumption of full separability between energy and non-energy goods, the total household consumption of non-durable non-energy goods (Consumption_Non_Durable_Non_Energy_rht) can be drawn as a remnant as follows:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/206e4c4c-52a7-4bcc-88ac-28b108959c1b)
+
+These expenditures are distributed among six different non-durable non-energy bundles of goods. In order to allocate the total consumption of non-durable non-energy goods among the different bundles of goods considered, we construct a system of demand equations. Using this approach, we determine the share of a generic bundle of goods m in Consumption_Non_Durable_Non_Energy_rht. Hence, the total expenditure for a generic category of non-energy non-durable consumption (〖Consumption_Non_Durable_Non_Energy_by_category〗_rhmt) is as follows:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/8161f768-8b45-403e-a639-e9a9f48eefcb)
+
+Consumption_Non_Durable_Non_Energy_rht (budget share) for each type of household and region. These weights explain the share of expenditure on each of the different goods as a function of the prices of all bundles of goods and total non-energy non-durable expenditure. 
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/a062a5b4-8775-4daa-b08b-7bd325efc0d8)
+
+where Constant_QUAIDS_rhmt, Beta_QUAIDS_1_mn, Beta_QUAIDS_2_m and Beta_QUAIDS_3_m are terms derived from the estimation of a QUAIDS model (Banks et al., 1997) that have the following interpretations: Constant_QUAIDS_rmnt is a constant that captures region and household type effects on the shares of the different bundles of goods; Beta_QUAIDS_1_mn reflects the effects on the budget share of changes in the own and cross-prices of the different bundles of goods m and n; and, Beta_QUAIDS_2_m and n report the effects on the budget share of the change in households’ expenditure on non-energy non-durable goods. Both Price_QUAIDS_1_rht and Price_QUAIDS_2_rhtare price indices calculated as:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/add8811f-c457-4bf0-abb6-e6ca0235515f)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/750f48d0-b19c-491e-9a0e-a771e6516993)
+
+As mentioned above, the equations of the household submodule determine consumption in terms of representative households, either one (H=1) or more than one (H>1) depending on each region. Therefore, the vector of consumption expenditure by type of good obtained from the consumption equations for each household type and region must be multiplied by the number of households it represents out of the total households in society (i.e., by its population representativeness). These weights vary over time and are calculated based on information from the economic and socio-demographic modules. Thus, updates of the representativeness of the household types in each region are based on the following data. On the one hand, if H>1, the number of households represented by each of our 60 household typologies varies as a function of demographic and/or economic changes affecting the variables used in their definition. In particular, the socio-demographic module provides, for each region, information on the number of households for 12 different typologies (*4). This information is combined with data on the distribution of income per household type coming from the economic module. Thus, depending on the economic situation and income redistribution, households will move between low- and high-income levels, affecting the demand for goods and services and welfare measures. On the other hand, if H=1, we have only one representative household in the region and, therefore, the data needed is just the total number of households in these regions over the years simulated in WILIAM. This information comes from the demographic module.
+
+The result of the system of equations described in this section is a set of vectors of consumption of 13 categories, for each type of representative households in each region in purchaser pieces Consumption_by_category_rhlt. In order to link these vectors to the IO model, a series of transformation are required. First, the consumption has to be multiplied by the number of households by category in order to get the aggregated consumption by region:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/5965037c-31b5-44b4-8020-bf335f209c6f)
+
+The resulting vectors of aggregated consumption by 13 categories, household type and regions are transformed into vector of household final consumption expenditure by industry (Final_demand_PP_(ri,HFCE,t), which is part of Final_demand_PP_rict) using a set of bridge matrices linking the 13 consumption categories and the 62 industries of WILIAM:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/046df563-363a-4998-bb1c-c11b37e43333)
+
+This vector will be further transformed into a vector of final demand in real terms and basic prices Final_demand_BP_real_(ri,HFCE,t) (see section I-O price model and valuation) and linked to the IO model .
+
+*2 - For private transportation the price index refers to fuel price.
+
+*3 - Another option to deal with prices is combining the energy price and the efficiency variable into one “service” price term.
+
+*4 - Urban single adult with children; urban single adult without children; urban couple with children; urban couple without children; other urban households with children; other urban households without children; rural single adult with children; rural single adult without children; rural couple with children; rural couple without children; other rural households with children; and, other rural households without children.
 
 ## The government submodule
+The government submodule includes a set of equations which calculate the main components of the government accounts, including the government revenue, expenditure, and the balances and change in the stock of debt. 
+
+The functioning of the government submodule can be summarised in two stages:
+1. For every time step, the government makes a prediction of the evolution of nominal GDP and imposes some specific policy objectives for the total revenue to GDP and deficit/surplus to GDP ratios and (by difference) for total expenditure (all in nominal terms).
+1. The actual revenue, expenditure, deficit/surplus and change in gross debt are calculated considering the exogenous parameters and the policy variable, as well as the evolution of different endogenous variables in the model.
+
+Thus, the submodule starts with the assumption that the Government of each of the countries/regions of the model (r) forecasts, at the beginning of each time step (year), three key variables:
+* The GDP growth for the incoming year: GDP_growth_obj_rt (by the fault is equal to the GDP growth rate in the previous period)
+* The objective value for the Deficit/Surplus to GDP ratio: Gov_DeficitSurplus_to_GDP_obj_rt,
+* The objective ratio for the total Revenue to GDP ratio:  Gov_Revenue_to_GDP_obj_rt,
+
+These three variables are given exogenously (by default or changed by the user).
+
+These parameters are used to compute government’s objectives in terms of GDP, revenue and budget balance:
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/032a4999-69d0-43d1-b390-db17439ba393)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/7e6bd964-3c54-4e25-bba4-823d41cb91ca)
+
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/ed5b4551-5634-4209-a6c6-41908e50d98c)
+
+Once the target values for government deficit/surplus and revenue have been obtained, the total projected expenditure can be calculated as:
+
 
 ### Government revenue
 
@@ -138,7 +286,9 @@ The core data of the firms/production submodules is the WILIAM MRIO database. Th
 
 The information of the WILIAM-MRIO database has been complemented with data from the EU KLEMS and WORLD KLEMS databases. This information has been used to estimate/calculate some parameters of the firms/production submodule.
 
+Table. WILIAM and NACE Rev. 2 sectors.
 
+![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/ffdefffc-97e9-4e73-a219-030f70cfa9d1)
 
 ## Data for the international trade submodule
 For the case of parametrization of the international trade submodule the data for estimating Armington elasticities have been collected from the World Input Output Database (WIOD). The WIOD comprises as set of time series (2000-2014) of supply, use and MRIO tables for 56 industries (and 56 products in the case of the supply and use tables) and 43 countries plus the rest of the world as an individual region. The WIOD also contains a set of socioeconomic accounts including, among other information, data on deflators. In the next lines we will detail the data treatment for imports and domestic consumption as well as for deflators.
