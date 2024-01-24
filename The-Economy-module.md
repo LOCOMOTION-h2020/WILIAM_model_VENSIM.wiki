@@ -694,3 +694,18 @@ In this section we list some of the policies parameters of the economic module.
 * Unemployment rate (units: rate). 
 
 # References
+* Auerbach, A. J., & Gorodnichenko, Y. (2012). Measuring the Output Responses to Fiscal Policy. American Economic Journal: Economic Policy, 4(2), 1–27. https://doi.org/10.1257/pol.4.2.1
+* Böhringer, C., García-Muros, X., & González-Eguino, M. (2019). A Progressive Environmental Tax Reform for Spain. Economics of Energy & Environmental Policy, 8(2), 141–160. https://www.jstor.org/stable/26780610
+* Campbell, J. Y., & Mankiw, N. G. (1991). The response of consumption to income: A cross-country investigation. European Economic Review, 35(4), 723–756. https://doi.org/https://doi.org/10.1016/0014-2921(91)90033-F
+* Capellán-Pérez, I., de Blas, I., Nieto, J., de Castro, C., Miguel, L. J., Carpintero, Ó., Mediavilla, M., Lobejón, L. F., Ferreras-Alonso, N., Rodrigo, P., Frechoso, F., & Álvarez-Antelo, D. (2020). MEDEAS: a new modeling framework integrating global biophysical and socioeconomic constraints. Energy & Environmental Science, 13(3), 986–1017. https://doi.org/10.1039/C9EE02627D
+* Carroll, C. D. (1996). Buffer-Stock Saving and the Life Cycle/Permanent Income Hypothesis. National Bureau of Economic Research Working Paper Series, No. 5788. https://doi.org/10.3386/w5788
+* Carroll, C., & Kimball, M. (1995). On the Concavity of the Consumption Function. https://EconPapers.repec.org/RePEc:wpa:wuwpma:9503003
+* Eggertsson, G. B., & Krugman, P. (2012). Debt, Deleveraging, and the Liquidity Trap: A Fisher-Minsky-Koo Approach*. The Quarterly Journal of Economics, 127(3), 1469–1513. https://doi.org/10.1093/qje/qjs023
+* Fisher, J. D., D. S. Johnson, T. M. Smeeding and J. P. Thompson (2020), “Estimating the Marginal Propensity to Consume Using the Distributions of Income, Consumption, and Wealth”, Journal of Macroeconomics, Vol. 65.
+* Jappelli, T., & Pistaferri, L. (2020). Reported MPC and Unobserved Heterogeneity. American Economic Journal: Economic Policy, 12(4), 275–297. https://doi.org/10.1257/pol.20180420
+* Kratena, K., Streicher, G., Salotti, S., Sommer, M., & Valderas Jaramillo, J. (2017). FIDELIO 2: Overview and theoretical foundations of the second version of the Fully Interregional Dynamic Econometric Long-term Input- Output model for the EU-27. https://doi.org/10.2760/313390
+* D. Krueger, K. Mitman, F. Perri, (2016). Macroeconomics and Household Heterogeneity. Editor(s): John B. Taylor, Harald Uhlig, Handbook of Macroeconomics, Elsevier, Volume 2, Pages 843-921. https://doi.org/10.1016/bs.hesmac.2016.04.003. 
+* Luengo-Prado, J. M. (2006). Durables, nondurables, down payments and consumption excesses. Journal of Monetary Economics, 53(7), 1509–1539. https://doi.org/https://doi.org/10.1016/j.jmoneco.2005.05.010
+* Sarantis, N., & Stewart, C. (2003). Liquidity constraints, precautionary saving and aggregate consumption: an international comparison. Economic Modelling, 20(6), 1151–1173. https://doi.org/https://doi.org/10.1016/S0264-9993(02)00080-9
+* United Nations. (2010). System of National Accounts 2008. United Nations. https://doi.org/10.18356/4fa11624-en
+* van de Ven, D.-J., González-Eguino, M., & Arto, I. (2018). The potential of behavioural change for climate change mitigation: a case study for the European Union. Mitigation and Adaptation Strategies for Global Change, 23(6), 853–886. https://doi.org/10.1007/s11027-017-9763-y
