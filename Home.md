@@ -1,6 +1,6 @@
 ### Welcome to the WILIAM model wiki!
 
-This is a space dedicated to document WILIAM model. You will be able to know more information on WILIAM and understand the key modelling issues and the adopted assumptions for model implementation. The information is structured following the WILIAM modules:
+This is a space dedicated to document WILIAM model. You will be able to know more information on WILIAM and understand the key modelling issues and the adopted assumptions for model implementation. The information is structured following the WILIAM modules :
 
 1. [The WILIAM model](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model)
 1. [The Demography module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Demography-module)
