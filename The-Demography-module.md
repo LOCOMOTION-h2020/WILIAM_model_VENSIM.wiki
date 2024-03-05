@@ -4,7 +4,7 @@ The economy is conditioned by humans, including their consumption. Food, energy,
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/ac775aae-6e16-48b5-8921-02d3551ea386)
 
-Figure.  General scheme of the Demography module in WILIAM.
+Figure. General scheme of the Demography module in WILIAM.
 
 Endogenous variables in the population dynamics are births, deaths, and migration flows, expanded to the life expectancy at birth and mortality rates. Exogenous data feed the model with historical data, which is also used to implement realistic scenario hypothesis for the future trends. These are:
 
