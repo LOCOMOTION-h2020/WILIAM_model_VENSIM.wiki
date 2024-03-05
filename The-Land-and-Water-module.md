@@ -1,5 +1,5 @@
 # General description
-The Land and Water module is one of the eight modules belonging to the WILIAM model. It is structured according to several submodules as shown in the Figure, which reflects the relationships of Land and Water submodules with the rest of the model and the allocates related to this module. The Land and Water module is working in 9 global regions (EU27, UK, CHINA, EASOC, INDIA, LATAM, RUSSIA, USMCA, and LROW).
+The Land and Water module is one of the eight modules belonging to the WILIAM model. It is structured according to several submodules as shown in the Figure, which reflects the relationships of Land and Water submodules with the rest of the model and the allocates related to this module. The Land and Water module is working in 9 global regions (EU27, UK, CHINA, EASOC, INDIA, LATAM, RUSSIA, USMCA, and LROW). 
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/b1d80c85-4349-4d70-a466-158e511e9056)
 
