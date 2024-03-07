@@ -12,4 +12,3 @@
 1. [Softwares and Interfaces of the WILIAM model](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Softwares-and-Interfaces-of-the-WILIAM-model)
 1. [Model versions](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-versions)
 1. [Model transparency](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-transparency)
-1. [Model availability](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-availability)
