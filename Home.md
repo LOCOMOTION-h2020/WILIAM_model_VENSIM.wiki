@@ -11,7 +11,7 @@ This is a space dedicated to document WILIAM model. You will be able to know mor
 1. [The Climate module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module)
 1. [The Materials module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module)
 1. [The Society module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Society-module)
-1. [The WILIAM scenarios](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Scenarios-in-WILIAM)
+1. [Scenarios in WILIAM](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Scenarios-in-WILIAM)
 1. [Software and Interfaces of the WILIAM model](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Softwares-and-Interfaces-of-the-WILIAM-model)
 1. [Model versions](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-versions)
 1. [Model transparency](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-transparency)
