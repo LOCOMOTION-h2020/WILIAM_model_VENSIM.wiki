@@ -12,6 +12,7 @@ The policies and hypotheses are introduced to the model as exogenous inputs, bei
 
 WILIAM has dozens of modelled policies and hypotheses and they are distributed across all the modules . All these are gathered in a common file (scenario_parameters.xlsx) which is structured by (1) a control panel collating all the policies and hypotheses structured by modules, and including a synthetic description of each one of them, and (2) one tab per module where the parametrization of each policy is performed. This structure is intended to ease model usability for non-experts, and it is available for both the Vensim (DSS and freeware Model Reader) and python versions. 
 
+![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/54ec6aaf-d4c9-47b3-a71e-e7453e240f19)
 _View of the list_policies_hypotheses sheet in the scenario_parameters-xlsx file. Here the user can find a general description of the policies modelled in WILIAM and how to modify the inputs in order to design new scenarios. _
 
 # Visualization of results
