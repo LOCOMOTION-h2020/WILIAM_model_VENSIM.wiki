@@ -1,6 +1,6 @@
 # General description of WILIAM model
 
-WILIAM is a system dynamics policy-simulation model, descendent from the MEDEAS model  (Capellán-Pérez et al., 2020) which has been designed to explore long-term decarbonization pathways within planetary boundaries by addressing a series of limitations of existing IAMs. In fact, despite the high number of IAMs, many share several relevant and disputable hypotheses/characteristics. The main shortcomings aimed to be addressed with WILIAM are:
+WILIAM is a system dynamics policy-simulation model, descendent from the MEDEAs model  (Capellán-Pérez et al., 2020) which has been designed to explore long-term decarbonization pathways within planetary boundaries by addressing a series of limitations of existing IAMs. In fact, despite the high number of IAMs, many share several relevant and disputable hypotheses/characteristics. The main shortcomings aimed to be addressed with WILIAM are:
 * Lack of plurality/simplified representation of economic processes typically based on optimization.
 * Equilibrium dynamics.
 * Aggregate production functions and representative agents (Hardt & O’Neill, 2017; Scrieciu et al., 2013).
