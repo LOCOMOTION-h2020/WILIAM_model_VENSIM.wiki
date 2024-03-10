@@ -3,17 +3,21 @@ Large-scale IAMs as WILIAM are so complex that a clear methodology is needed to 
 
 The main objective of IAMs is to assist in the search and analysis of sustainability strategies. In order to do this,they usually compare different scenarios, which basically can be understood as normative, descriptive, or exploratory alternatives, expanding cognitive limitations from bounded realities and formulating relatable and plausible future narratives. In this sense, Scenario Methodology is a a popular and practical method to apply IAMs, which allows to design simulations and show results in a coordinated, internally consistent and structured way. To implement a scenario in WILIAM, we need to define a series of elements that will allow us to run simulations. These elements are: 
 
-* storylines/narratives for broad socioeconomic trends that could be followed by societies in the future and allow to give internal consistency to all the exogenous scenario inputs which need to be parametrized,  
-* overall goals acting as “benchmarks” to gauge whether a simulated scenario leads to a desirable solution to the identified problems, 
-* policies, which refer to an action to modify the current situation which has been agreed by a group of people.  
-* hypotheses are not controllable by humans and they should be the same for all sets of baseline and policy-action scenarios.   
+* **storylines/narratives** for broad socioeconomic trends that could be followed by societies in the future and allow to give internal consistency to all the exogenous scenario inputs which need to be parametrized,  
+* **overall goals** acting as “benchmarks” to gauge whether a simulated scenario leads to a desirable solution to the identified problems, 
+* **policies**, which refer to an action to modify the current situation which has been agreed by a group of people.  
+* **hypotheses** are not controllable by humans and they should be the same for all sets of baseline and policy-action scenarios.   
 
 The policies and hypotheses are introduced to the model as exogenous inputs, being possible to work both with deterministic and probabilistic information. In WILIAM, policies are often modelled as policy targets, that is, the intended effect of a given policy measure or a combination of them. But also with policy instruments and even sometimes more general policy goals, depending on the level of detail of the represented dimensions in the model. And finally, overall goals need to be set to check whether the policy portfolio tested in the simulation has fulfilled the pre-defined general goals. Since WILIAM is a multi-regional model, all these elements must take into account eventual regional heterogeinities. Hence, building a consistent scenario with WILIAM requires a deep knowledge on how the model is built. 
 
-WILIAM has dozens of modelled policies and hypotheses and they are distributed across all the modules . All these are gathered in a common file (scenario_parameters.xlsx) which is structured by (1) a control panel collating all the policies and hypotheses structured by modules, and including a synthetic description of each one of them, and (2) one tab per module where the parametrization of each policy is performed. This structure is intended to ease model usability for non-experts, and it is available for both the Vensim (DSS and freeware Model Reader) and python versions. 
+WILIAM has dozens of modelled policies and hypotheses and they are distributed across all the modules . All these are gathered in a common file (_/scenario_parameters/scenario_parameters.xlsx_) which is structured by (1) a control panel collating all the policies and hypotheses structured by modules, and including a synthetic description of each one of them, and (2) one tab per module where the parametrization of each policy is performed. This structure is intended to ease model usability for non-experts, and it is available for both the Vensim (DSS and freeware Model Reader) and python versions. 
 
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/54ec6aaf-d4c9-47b3-a71e-e7453e240f19)
-_View of the list_policies_hypotheses sheet in the scenario_parameters-xlsx file. Here the user can find a general description of the policies modelled in WILIAM and how to modify the inputs in order to design new scenarios. _
+_View of the list_policies_hypotheses sheet in the scenario_parameters-xlsx file. Here the user can find a general description of the policies modelled in WILIAM and how to modify the inputs in order to design new scenarios._
+
+_/scenario_parameters/switches.xlsx_ includes options to (de)activate links inside the model. These switches have different technical purposes such as modularizing the model and help doing testing and validation. Hence, these switches are mainly used during model development and should not be considered scenario inputs when designing and running a scenario with the full model.  
+
+For a practical guide on how to run WILIAM, check the User Guide (WILIAM_User_Guide.pdf) distributed with the model.
 
 # Visualization of results
 To ease results interpretation, a specific view collating the most relevant indicators by module has been developed: 'indicators_full_model'. For more detail, each module includes a specific view of 'list_outputs_and_indicators'.
