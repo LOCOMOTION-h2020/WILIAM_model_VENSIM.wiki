@@ -15,9 +15,13 @@ WILIAM has dozens of modelled policies and hypotheses and they are distributed a
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/54ec6aaf-d4c9-47b3-a71e-e7453e240f19)
 _View of the list_policies_hypotheses sheet in the scenario_parameters-xlsx file. Here the user can find a general description of the policies modelled in WILIAM and how to modify the inputs in order to design new scenarios._
 
+Despite all the scenario inputs modelled by default in the model, any user is welcome to model their own policies and hypotheses, and if any part of the structure of the model does not suits its narrative/purpose (which may be especially the case for exploring radical transformation futures), he/she is also welcome to modify the structure of the model.
+
 _/scenario_parameters/switches.xlsx_ includes options to (de)activate links inside the model. These switches have different technical purposes such as modularizing the model and help doing testing and validation. Hence, these switches are mainly used during model development and should not be considered scenario inputs when designing and running a scenario with the full model.  
 
 For a practical guide on how to run WILIAM, check the User Guide (WILIAM_User_Guide.pdf) distributed with the model.
+
+We will be happy to hear about any result using WILIAM at info.wiliam [@] uva.es.
 
 # Visualization of results
 To ease results interpretation, a specific view collating the most relevant indicators by module has been developed: 'indicators_full_model'. For more detail, each module includes a specific view of 'list_outputs_and_indicators'.
