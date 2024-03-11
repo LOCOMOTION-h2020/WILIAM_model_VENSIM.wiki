@@ -1,4 +1,4 @@
-WILIAM 1.1 BETA (July 2023) was documented in the D11.2 e-Handbook.
+WILIAM 1.1 BETA (July 2023) was documented in the [D11.2 e-Handbook](https://www.locomotion-h2020.eu/resources/main-project-reports/).
 
 From then, the following versions (Vensim) have been released incorporating a series of improvements with relation to the previous version:
 
