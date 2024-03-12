@@ -14,9 +14,9 @@ WILIAM focuses on the detailed representation of the economic processes followin
 
 WILIAM comprises 8 modules of Earth and human systems: (1) Demography, (2) Society, (3) Economy, (4) Finance, (5) Energy, (6) Materials, (7) Land and Water, and (8) Climate. Figure 12 shows the structure overview with the main linkages between modules. Different modules reach different levels of detail and complexity. WILIAM starts to run in 2005 and typically runs until 2060, although the simulation horizon may be extended to 2100. WILIAM is a multiregional model which blends top-down and bottom-up (end-use) modelling approaches, and it integrates knowledge and methods from different disciplines aiming to capture the main dynamics between human and natural systems. This comprehensive integration is particularly relevant when modelling disruptive scenarios involving significant shifts in economic structure, social values, norms, and individual behaviour. Indeed, the ultimate goal of WILIAM is to explore the social, economic, and environmental implications at the global and regional levels of long-term socio-ecological transition pathways, considering biophysical planetary limits as well as socio-economic constraints. The validation of the model has been carried out following several of the usual validation procedures of models in system dynamics (Barlas, 1996; Sterman, 2000). The historical data has been used for a first validation, and the results will also be compared with other models. 
 
-![image](https://github.com/LOCOMOTION-h2020/WILIAM-model-tools/assets/152373145/50aa5fb5-3c86-4736-a21b-3a5782aee07d)
+![WILIAM 1 3 BETA](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/c027a369-0319-4fd0-85f8-3ea71ec962d8)
 
-Figure: WILIAM (v1.1) simplified structure overview. Main linkages between modules
+Figure: WILIAM (v1.3) inter-module diagram.
 
 Below is a summary of the main characteristics of WILIAM model:
 
