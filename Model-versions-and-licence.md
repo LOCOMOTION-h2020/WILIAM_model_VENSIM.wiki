@@ -2,8 +2,8 @@ WILIAM 1.1 BETA (July 2023) was documented in the [D11.2 e-Handbook and the D9.3
 
 From then, the following versions (Vensim) have been released incorporating a series of improvements with relation to the previous version:
 
-* [1.2 BETA (Vensim)](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/1.2-BETA-(Vensim)). 
-* [1.3 BETA (Vensim)](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/1.3-BETA-(Vensim)). 
+* [1.2 BETA (Vensim)](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/1.2-BETA-(Vensim)) (1/12/2023). 
+* [1.3 BETA (Vensim)](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/1.3-BETA-(Vensim)). (13/03/2024)
 
 Licence for versions 1.1, 1.2 and 1.3 of WILIAM (Vensim) is MIT and its full description is available [here](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Licence-2019%E2%80%902023).
 
