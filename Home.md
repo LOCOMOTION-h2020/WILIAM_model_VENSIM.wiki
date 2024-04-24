@@ -19,7 +19,7 @@ This is a space dedicated to document WILIAM model. You will be able to know mor
 
 Use the sidebar to navigate between the different pages and contents.
 
-Despite our ambition is to update this wiki with each release, this is not always possible, so the current wiki mostly documents the v1.1 version.
+Despite our ambition is to update this wiki with each release, this is not always possible, so the current wiki mostly documents the v1.1 version. Details between model versions can be found in [Model versions and licence](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Model-versions-and-licence) page.
 
 ### BETA VERSION NOTE:
 Note that, although the WILIAM model is in a very advanced stage of development which allows to obtain partial results of some dimensions, features and interlinks which are reliable and informative, there are still some critical features not fully developed or validated which prevent the user from using the whole model to explore long-term decarbonisation pathways within planetary boundaries since without them, implausible results are obtained.
