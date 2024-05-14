@@ -1,5 +1,6 @@
 1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Energy-module#general-description)
 2. [Submodules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Energy-module#submodules)
+   * 2.1 [End-use](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Energy-module#end-use-submodule)
 3. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Energy-module#data-sources)
 4. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Energy-module#implemented-policies)
 5. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Energy-module#key-outputs)
