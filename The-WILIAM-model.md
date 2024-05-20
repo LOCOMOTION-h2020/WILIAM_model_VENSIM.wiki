@@ -1,24 +1,22 @@
 # General description of WILIAM model
 
-WILIAM is a system dynamics policy-simulation model, descendent from the MEDEAS model  (Capellán-Pérez et al., 2020) which has been designed to explore long-term decarbonization pathways within planetary boundaries by addressing a series of limitations of existing IAMs. In fact, despite the high number of IAMs, many share several relevant and disputable hypotheses/characteristics. The main shortcomings aimed to be addressed with WILIAM are:
-* Lack of plurality/simplified representation of economic processes typically based on optimization.
-* Equilibrium dynamics.
-* Aggregate production functions and representative agents (Hardt & O’Neill, 2017; Scrieciu et al., 2013).
-* Future energy transitions modelled as demand-driven transformations (assumption of future high energy availability at affordable cost, both for renewables and non-renewables).
-* The neglect of implications of future energy investments required to achieve the transition to renewables for the entire system Energy Return on Energy Investment of the full system (Capellán-Pérez et al., 2019).
-* Difficulties to reach 100% renewable systems.
-* Underestimation of the damages caused by climate change.
-* The absence of the material dimension and key sustainability dimensions other than climate change.
+WILIAM is a system dynamics policy-simulation model, descendent from the MEDEAS model  (Capellán-Pérez et al., 2020) which has been designed to capture the socioeconomic implications of the energy transition(s) accounting for biophysical constraints. 
 
-WILIAM focuses on the detailed representation of the economic processes following a Dynamic Econometric Input-Output approach and consistently linking the economic and biophysical spheres according to the principles of Ecological Macroeconomics. WILIAM follows a complex system approach, in which the interactions between dimensions are more relevant than the complexity within each module. System Dynamics allows to capture complex feedback loops and nonlinear relationships among social, economic, and environmental variables. 
+WILIAM comprises 8 modules of Earth and human systems: (1) Demography, (2) Society, (3) Economy, (4) Finance, (5) Energy, (6) Materials, (7) Land and Water, and (8) Climate. Figure 12 shows the structure overview with the main linkages between modules. Different modules reach different levels of detail and complexity. WILIAM starts to run in 2005 and typically runs until 2060, although the simulation horizon may be extended to 2100. WILIAM is a multiregional model which blends top-down and bottom-up (end-use) modelling approaches, and it integrates knowledge and methods from different disciplines aiming to capture the main dynamics between human and natural systems. WILIAM follows a complex system approach, in which the interactions between dimensions are more relevant than the complexity within each module. System Dynamics allows to capture complex feedback loops and nonlinear relationships among social, economic, and environmental variables. 
 
-WILIAM comprises 8 modules of Earth and human systems: (1) Demography, (2) Society, (3) Economy, (4) Finance, (5) Energy, (6) Materials, (7) Land and Water, and (8) Climate. Figure 12 shows the structure overview with the main linkages between modules. Different modules reach different levels of detail and complexity. WILIAM starts to run in 2005 and typically runs until 2060, although the simulation horizon may be extended to 2100. WILIAM is a multiregional model which blends top-down and bottom-up (end-use) modelling approaches, and it integrates knowledge and methods from different disciplines aiming to capture the main dynamics between human and natural systems. This comprehensive integration is particularly relevant when modelling disruptive scenarios involving significant shifts in economic structure, social values, norms, and individual behaviour. Indeed, the ultimate goal of WILIAM is to explore the social, economic, and environmental implications at the global and regional levels of long-term socio-ecological transition pathways, considering biophysical planetary limits as well as socio-economic constraints. The validation of the model has been carried out following several of the usual validation procedures of models in system dynamics (Barlas, 1996; Sterman, 2000). The historical data has been used for a first validation, and the results will also be compared with other models. 
+This comprehensive integration is particularly relevant when modelling disruptive scenarios involving significant shifts in economic structure, social values, norms, and individual behaviour. Indeed, the ultimate goal of WILIAM is to explore the social, economic, and environmental implications at the global and regional levels of long-term socio-ecological transition pathways, considering biophysical planetary limits as well as socio-economic constraints. The validation of the model has been carried out following several of the usual validation procedures of models in system dynamics (Barlas, 1996; Sterman, 2000). The historical data has been used for a first validation, and the results will also be compared with other models. 
 
 ![WILIAM 1 3 BETA](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/c027a369-0319-4fd0-85f8-3ea71ec962d8)
 
 Figure: WILIAM (v1.3) inter-module diagram.
 
-Below is a summary of the main characteristics of WILIAM model:
+![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/12a95ecc-4e08-4a80-af03-a95730523ebb)
+
+Figure: WILIAM regions. For some modules, the EU27 is further disaggregated by member state.
+
+## Main characteristics
+
+Below is a summary of the main characteristics of the WILIAM model:
 
 * Open source (MIT license).
 * Modular structure. 
@@ -38,10 +36,14 @@ Below is a summary of the main characteristics of WILIAM model:
 * The improvement in scenario assessment by integrating demand management policies across modules, particularly for passenger transport and diets.
 * A rich portfolio of conventional and heterodox policies (CO2 taxes, basic income, behavioural changes, working time reduction, recycling, etc.) aiming at being able to simulate a broad range of narratives, such as Green Growth, Green Deal and Post-growth/Degrowth.
 
+## Model development motivation
+Despite countless IAMs have been developed in the decades since the pioneering World3 model was created in the early 1970s (Meadows et al. 1972) and great advances have been made in the field since then, many IAMs share a core set of assumptions whose validity is being disputed in the scientific community, leaving scope for improvement. WILIAM aims to focus on the following:
+
+![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/2d81b6cc-e15f-4ea3-9dd0-36eed693ffcf)
+
+
 # References
 * Barlas, Y. (1996). Formal aspects of model validity and validation in system dynamics. System Dynamics Review, 12(3), 183–210. https://doi.org/https://doi.org/10.1002/(SICI)1099-1727(199623)12:3<183::AID-SDR103>3.0.CO;2-4
 * Capellán-Pérez, I., de Blas, I., Nieto, J., de Castro, C., Miguel, L. J., Carpintero, Ó., Mediavilla, M., Lobejón, L. F., Ferreras-Alonso, N., Rodrigo, P., Frechoso, F., & Álvarez-Antelo, D. (2020). MEDEAS: a new modeling framework integrating global biophysical and socioeconomic constraints. Energy & Environmental Science, 13(3), 986–1017. https://doi.org/10.1039/C9EE02627D
-* Capellán-Pérez, I., de Castro, C., & Miguel González, L. J. (2019). Dynamic Energy Return on Energy Investment (EROI) and material requirements in scenarios of global transition to renewable energies. Energy Strategy Reviews, 26, 100399. [https://doi.org/https://doi.org/10.1016/j.esr.2019.100399](https://doi.org/https:/doi.org/10.1016/j.esr.2019.100399)
-* Hardt, L., & O’Neill, D. W. (2017). Ecological Macroeconomic Models: Assessing Current Developments. Ecological Economics, 134, 198–211. [https://doi.org/https://doi.org/10.1016/j.ecolecon.2016.12.027](https://doi.org/https:/doi.org/10.1016/j.ecolecon.2016.12.027)
-* Scrieciu, S., Rezai, A., & Mechler, R. (2013). On the economic foundations of green growth discourses: the case of climate change mitigation and macroeconomic dynamics in economic modeling. WIREs Energy and Environment, 2(3), 251–268. [https://doi.org/https://doi.org/10.1002/wene.57](https://doi.org/https:/doi.org/10.1002/wene.57)
+* Meadows, Donella H., Dennis L. Meadows, Jorgen Randers, y William W Behrens III. The Limits to Growth. New York (USA): Universe Books, 1972.
 * Sterman, J. D. (2000). Business dynamics: systems thinking and modeling for a complex world.
