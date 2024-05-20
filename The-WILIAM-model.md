@@ -12,24 +12,25 @@ This comprehensive integration is particularly relevant when modelling disruptiv
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/12a95ecc-4e08-4a80-af03-a95730523ebb)
 **_Figure 2: WILIAM regions. For some modules, the EU27 is further disaggregated by member state._**
 
-## Main characteristics
+## Model structure
 
-Below is a summary of the main characteristics of the WILIAM model:
+### Modules
 
+The modular structure allows for flexibly testing, improving and expanding each module without impairing the robustness of the models as a whole:
+
+* **Demography**: allows to develop comprehensive scenarios of regional population evolution (including household’s heterogeneity) feeding economy, given exogenous assumptions.
+* **Society**: includes indicators of inequality (Gini), development (HDI) and a stylized education submodule.
+* **Economy**: The economy is represented by a dynamic econometric model covering 35 regions, with detailed representation of consumption (including 60 households’ types), production (based on input-output tables of 62 sectors), government (including collection of taxes + public expenditures), investment, labour, international trade and financial dimensions. The economy module is integrated with the rest of the modules: changes in the physical bottom-up models (e.g. energy transformation, transport, material extraction) affects the economic model (e.g. production structure, production/consumption/investment decisions) and vice versa.
+* **Finance**: allows a better understanding of the constraints in the economic and energy system due to financial assets and public and private debt.
+* **Energy**: The full energy supply-chain is represented with high detail through the main refinery, transformation and supply processes. The variability of renewables is considered by keeping track of sub-annual time scale effects on annual energy balances depending on the current power system setup of build-up of generation capacities and flexibility capacities (demand-side management, storage, sector coupling, hydrogen and synthetic fuels). The computation of the EROI of the full system considers the EROI and material requirements of green technologies, which feedbacks the energy demand. Techno-sustainable potentials of renewables are included considering biophysical, geographical, natural resources and EROI constraints. Passenger transport are modelled bottom-up and includes a detailed representation of 11 transport modes, 10 power trains and a portfolio of behavioural policies.
+* **Materials**: The module includes fossil fuels, uranium and the main base metals which are fully integrated with energy and economy modules. The material requirements for key green technologies are also assessed in a bottom-up way for solar, wind and electric batteries.
+* **Land and water**: The land-use module including human food, energy and climate interactions, thus allowing endogenizing land-based renewable potentials (solar and bioenergy), considering the agriculture and land related emissions, and the effects of climate change on biophysical variables such as crop yields. The main output of the water module is water availability based on demand, supply and climate change impacts.
+* **Climate**: The module converts emissions coming from the other modules in changes in main climate variables, such as mean temperature change and sea level rise. Climate change impacts on capital stock, labour productivity and crop yields
+
+### Transversal features
 * Open source (MIT license).
 * Modular structure. 
 * Detailed geographical coverage: multi-regional world model with 8 global regions and the integration of the 27 EU countries individually for some dimensions.
-* Modules for demography and society, which allow to consider feedbacks such as migration and the effects of climate change on population. 
-* The economy is represented by a dynamic econometric model covering 35 regions, with detailed representation of consumption (including 60 household’s types), production (based on input-output tables of 62 sectors), government (including collection of taxes + public expenditures), investment, labour, international trade and financial dimensions.
-* Transport: a detailed representation of passenger transport including 11 transport modes, 10 power trains and a portfolio of behavioural policies.
-* Energy supply: representation with high detail of the full energy supply-chain through the main refinery, transformation, and supply processes.
-* Variability of renewables keeps track of sub-annual time scale effects on annual energy balances depending on the current power system setup of build-up of generation capacities and flexibility capacities (demand-side management, storage, sector coupling, hydrogen and synthetic fuels).
-* Computation of the EROI of the full system considering the EROI and material requirements of green technologies, which feedbacks the energy demand. 
-* Techno-sustainable potentials of renewables considering biophysical, geographical, natural resources and EROI constraints.
-* Modules of fossil fuels and metals fully integrated with Energy and Economy modules. The models are driven by a demand-price mechanism in which a higher price 1) reduces the demand for materials, and 2) triggers investment to increase the material extraction capacity, limited by available resources and increasing depletion rates. 
-* Land-use module including human food, energy, and climate interactions, thus allowing endogenizing land-based renewable potentials (solar and bioenergy), considering the agriculture and land related emissions, and the effects of climate change on biophysical variables such as crop yields. 
-* Water module: main outputs are water availability and water stress based on demand and supply.
-* Climate module converting emissions coming from the other modules in changes in main climate variables, such as mean temperature change and sea level rise.
 * Climate change impacts on capital stock and labour productivity.
 * The improvement in scenario assessment by integrating demand management policies across modules, particularly for passenger transport and diets.
 * A rich portfolio of conventional and heterodox policies (CO2 taxes, basic income, behavioural changes, working time reduction, recycling, etc.) aiming at being able to simulate a broad range of narratives, such as Green Growth, Green Deal and Post-growth/Degrowth.
