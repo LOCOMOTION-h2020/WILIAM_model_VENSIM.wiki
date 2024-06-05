@@ -19,7 +19,7 @@ The Land and Water module has been split into several submodules which are struc
 * The five submodules related to Land (Land uses, Croplands, Yields, Forests, and Grasslands) calculate the availability of land products from forests and agricultural lands.
 * The Water submodule calculates the demand of water for several uses and the availability of water for irrigation as a function of temperature and carbon concentration in the atmosphere and determines the availability of water for irrigation and other uses. 
 * In the Land products availability submodule, the supply and demand of land products are compared along with others for all uses (food, energy, industry) and the availability of resources, the possible shortage, is sent back to Land submodules.
-* Finally, agriculture and LULUCF emissions are calculated linking the Land and Climate modules. In particular, carbon dioxide, methane, and nitrous oxide emissions, which are sent to the climate module to calculate the total GHG anthropogenic emissions.
+* Finally, agriculture and LULUCF emissions are calculated  in the Emissions submodule linking the Land and Climate modules. In particular, carbon dioxide, methane, and nitrous oxide emissions, which are sent to the climate module to calculate the total GHG anthropogenic emissions.
 * Biophysical climate impacts  are calculated based on outputs from the climate module, and are sent to the Land submodules.
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/efe0e9b9-3f75-4edf-ae6f-78861c86f22a)
