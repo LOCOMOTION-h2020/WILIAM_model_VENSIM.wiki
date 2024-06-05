@@ -18,8 +18,9 @@ The Land and Water module has been split into several submodules which are struc
 * The Diets and land products demand submodule calculates diets according to GDP and policies (Flexitarian, Willet, Baseline, 100% plant based, and 50% plant-based diets), the land products demanded for food by using an Agro-food transformation matrix, and the land products demanded for energy and industry that will be sent to the Land products availability submodule to calculate the shortage of availability of land products.
 * The five submodules related to Land (Land uses, Croplands, Yields, Forests, and Grasslands) calculate the availability of land products from forests and agricultural lands.
 * The Water submodule calculates the demand of water for several uses and the availability of water for irrigation as a function of temperature and carbon concentration in the atmosphere and determines the availability of water for irrigation and other uses. 
-* Biophysical impacts of climate change are calculated in the Emissions submodule such as carbon dioxide, methane, and nitrous oxide emissions, and are sent to the Land submodules to calculate agricultural production. 
-* Finally, in the Land products availability submodule, the supply and demand of land products are compared along with others for all uses (food, energy, industry) and the availability of resources, the possible shortage, is sent back to Land submodules.
+* In the Land products availability submodule, the supply and demand of land products are compared along with others for all uses (food, energy, industry) and the availability of resources, the possible shortage, is sent back to Land submodules.
+* Finally, agriculture and LULUCF emissions are calculated linking the Land and Climate modules. In particular, carbon dioxide, methane, and nitrous oxide emissions, which are sent to the climate module to calculate the total GHG anthropogenic emissions.
+* Biophysical climate impacts  are calculated based on outputs from the climate module, and are sent to the Land submodules.
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/efe0e9b9-3f75-4edf-ae6f-78861c86f22a)
 
