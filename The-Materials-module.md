@@ -1,3 +1,28 @@
+1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#general-description)
+2. [Submodules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#submodules)
+   2.1 [Fossil fuel submodules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#fossil-fuel-submodules)
+      2.1.1 [Crude oil submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#crude-oil-submodule)
+      2.1.2 [Natural gas submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#natural-gas-submodule)
+      2.1.3 [Coal submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#coal-submodule)
+   2.2 [Metal submodules linked to economy](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#metal-submodules-linked-to-economy)
+      2.2.1 [Copper submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#copper-submodule)
+      2.2.2 [Aluminium submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#aluminium-submodule)
+      2.2.3 [Iron submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#iron-submodule)
+      2.2.4 [Nickel submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#nickel-submodule)
+      2.2.5 [Uranium submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#uranium-submodule)
+   2.3 [Material requirements of green energy technologies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#material-requirements-of-green-energy-technologies)
+3. [Methodological approach](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#methodological-approach)
+  3.1 [Equations for the metal module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#equations-for-the-metal-module)
+      3.1.1 [Iron, Copper, Aluminium and Nickel module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#iron-copper-aluminium-and-nickel-module)
+  3.2 [Most relevant equations for the fossil fuel module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#most-relevant-equations-for-the-fossil-fuel-module)
+4. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#data-sources)
+   4.1 [Data sources for the fossil fuel module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#data-sources-for-the-fossil-fuel-module)
+   4.2 [Data sources for the metal modules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#data-sources-for-the-metal-modules)
+   4.3 [Data sources for the Uranium and material requirements of green energy technologies modules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#data-sources-for-the-uranium-and-material-requirements-of-green-energy-technologies-modules)
+5. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#implemented-policies)
+6. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#key-outputs)
+7. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#references)
+
 # General description
 The Materials module is structured into (1) the Metal submodules (Fe, Cu, Ni and Al), (2) the Fossil fuels submodules (natural gas, crude oil, and coal) the (3) Uranium submodule, and (4) the submodules of Material requirements of green energy technologies (for solar PV, wind onshore, wind offshore and electric batteries). The Figures included in the desciption present the relationship to other modules of WILIAM.
  
@@ -346,7 +371,7 @@ The Materials module contains several policies that affect the main outputs of t
 * Set EOL recycling rate for the modelled metals.
 * Select Uranium maximum supply curve.
 
-# key outputs
+# Key outputs
 The most relevant outputs of Materials module are as follows:
 
 For the Fossil Fuel submodule: 
