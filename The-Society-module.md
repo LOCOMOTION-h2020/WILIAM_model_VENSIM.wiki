@@ -1,3 +1,10 @@
+1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Society-module#general-description)
+2. [Methodological approach](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Society-module#methodological-approach)
+3. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Society-module#data-sources)
+4. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Society-module#implemented-policies)
+5. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Society-module#key-outputs)
+6. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Society-module#references)
+
 # General description
 This module, together with the Economy module, is responsible of the social dimension. So far, few but relevant outputs are introduced to reflect the social impacts derived from policies. The figure below shows the general flow of information in this module. There are no feedbacks to other modules; society, so far, takes information from other modules to build social indicators.
 
