@@ -1,3 +1,10 @@
+1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Demography-module#general-description)
+2. [Methodological approach](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Demography-module#methodological-approach)
+3. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Demography-module#data-sources)
+4. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Demography-module#implemented-policies)
+5. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Demography-module#key-outputs)
+6. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Demography-module#references)
+
 # General description
 
 The economy is conditioned by humans, including their consumption. Food, energy, extraction of resources and their use are derived from the composition, size location and characteristics of the population. The population also produces the workforce for the economy, therefore an improved understanding and endogenization of age of population enables modelling of labour. This section briefly explains the physical dimension, i.e., mathematical equations representing the sex (female, male) and age of humans (5-year cohorts until 80) by region (35), including annual migration flows, fertility and mortality. A conceptual scheme of the Demography module is shown in the Figure. 
