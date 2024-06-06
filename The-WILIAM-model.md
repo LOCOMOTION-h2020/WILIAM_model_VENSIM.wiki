@@ -1,9 +1,9 @@
-1. [General description of WILIAM model] (https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model)
-2. [Model Structure] (https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#model-structure)
-   * 2.1 [Modules] (https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#modules)
-   * 2.2 [Transversal features] (https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#transversal-features)
-3. [Model development motivation] (https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#model-development-motivation)
-4. [References] (https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#references)  
+1. [General description of WILIAM model](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model)
+2. [Model structure](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#model-structure)
+   * 2.1 [Modules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#modules)
+   * 2.2 [Transversal features](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#transversal-features)
+3. [Model development motivation](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#model-development-motivation)
+4. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-WILIAM-model#references)  
 
 # General description of WILIAM model
 
