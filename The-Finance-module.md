@@ -1,3 +1,9 @@
+1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Finance-module#general-description)
+2. [Methodological approach](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Finance-module#methodological-approach)
+3. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Finance-module#data-sources)
+4. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Finance-module#implemented-policies)
+5. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Finance-module#key-outputs)
+
 # General description
 The Finance module of the WILIAM model aims to simulate the evolution of household wealth over time. In doing so, it affects their demand decisions and imposes financial constraints on the purchase of vehicles and housing. This module can simulate scenarios in all 35 WILIAM regions. For most European regions the module is disaggregated into 60 household types (as explained in the section on the Economy module). For those where no data were available, a single representative household has been used. 
 
