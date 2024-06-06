@@ -8,9 +8,9 @@
 
       3.1.2 [Household consumption](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#household-consumption)
 
-         3.1.2 [Consumption of durables](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#consumption-of-durables)
+      3.1.2 [Consumption of durables](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#consumption-of-durables)
 
-         3.1.2 [Consumption of non-durables](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#consumption-of-non-durables)
+      3.1.2 [Consumption of non-durables](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#consumption-of-non-durables)
 
    3.2 [The government submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-government-submodule)
 
