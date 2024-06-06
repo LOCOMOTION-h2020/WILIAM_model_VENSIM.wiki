@@ -38,8 +38,11 @@
 4.2 [Data sources for the metal modules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#data-sources-for-the-metal-modules)
    
 4.3 [Data sources for the Uranium and material requirements of green energy technologies modules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#data-sources-for-the-uranium-and-material-requirements-of-green-energy-technologies-modules)
+
 5. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#implemented-policies)
+
 6. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#key-outputs)
+
 7. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#references)
 
 # General description
