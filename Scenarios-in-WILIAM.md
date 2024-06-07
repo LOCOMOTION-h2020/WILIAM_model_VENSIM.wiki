@@ -1,3 +1,7 @@
+1. [Scenario building](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Scenarios-in-WILIAM#scenario-building)
+2. [Visualization of results](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Scenarios-in-WILIAM#visualization-of-results)
+3. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Scenarios-in-WILIAM#references)
+
 # Scenario building
 Large-scale IAMs as WILIAM are so complex that a clear methodology is needed to successfully apply them. Many methods exist depending on the pursued objectives, such as scenario methodology, uncertainty and sensitivity analyses, scenario discovery, back-casting techniques, etc. Anyway, in all cases there will be a need to parametrize (quantify) certain parameters which are exogenous inputs for the model and have been defined by model developers as parameters defining a scenario (by contrast to model parameters which represent the structure of the model). This is obviously a subjective assessment based on expert-judgement of the model developers, as ultimately every model is made of assumptions to simplify the reality
 
