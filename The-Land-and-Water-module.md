@@ -1,3 +1,22 @@
+1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#general-description)
+2. [Submodules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#submodules)
+   2.1 [Diets and land product demand submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#diets-and-land-product-demand-submodule)
+   2.2 [Land uses submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#land-uses-submodule)
+   2.3 [Cropland and yields submodules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#cropland-and-yields-submodules)
+   2.4 [Grassland submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#grassland-submodule)
+   2.5 [Forest submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#forest-submodule)
+   2.6 [Land products availability submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#land-products-availability-submodule)
+   2.7 [Emissions submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#emissions-submodule)
+   2.8 [Water submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#water-submodule)
+3. [Methodological approach](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#methodological-approach)
+   3.1 [Diets and land products demand submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#diets-and-land-products-demand-submodule)
+   3.2 [Land submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#land-submodule)
+   3.3 [Emissions submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#emissions-submodule-1)
+   3.4 [Water submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#water-submodule-1)
+4. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#data-sources)
+5. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#implemented-policies)
+6. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module#key-outputs)
+
 # General description
 The Land and Water module is one of the eight modules belonging to the WILIAM model. It is structured according to several submodules as shown in the Figure, which reflects the relationships of Land and Water submodules with the rest of the model and the allocates related to this module. The Land and Water module is working in 9 global regions (EU27, UK, CHINA, EASOC, INDIA, LATAM, RUSSIA, USMCA, and LROW). 
 
