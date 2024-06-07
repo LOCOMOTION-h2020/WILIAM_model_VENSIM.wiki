@@ -1,3 +1,10 @@
+1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module#general-description)
+2. [Methodological approach](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module#methodological-approach)
+3. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module#data-sources)
+4. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module#implemented-policies)
+5. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module#key-outputs)
+6. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module#references)
+
 # General description
 The Climate module is closely linked to the Land and Water modules, which is structured according to the submodules shown in the Land Use module. Below, in the zoom of the previously mentioned figure, it is possible to see the link of the Climate module with the rest of the modules and submodules of WILIAM, including also the Society, Economy and Energy modules.
 
