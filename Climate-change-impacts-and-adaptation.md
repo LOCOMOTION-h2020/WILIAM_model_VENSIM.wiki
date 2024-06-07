@@ -1,3 +1,15 @@
+1. [General description]()
+   1.1 [Society Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#society-module)
+   1.2 [Demography Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#demography-module)
+   1.3 [Economy Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#economy-module)
+   1.4 [Finance Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#finance-module)
+   1.5 [Land and Water Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#land-and-water-module)
+   1.6 [Energy Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#energy-module)
+   1.7 [Materials Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#materials-module)
+2. [Further information](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#further-information)
+3. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#references)
+
+# General description
 The high level of interrelationships in WILIAM allows it to be a powerful tool for evaluating the impacts of climate change, both direct and indirect, as well as for assessing their causal chains. In contrast to methods commonly used in other IAMs, such as highly aggregated damage functions that directly affect macroeconomic variables like GDP (referred to as top-down approaches), WILIAM enables the implementation of climate change impacts in a bottom-up manner, i.e., impacts can affect different variables, differentiated by sector and region (Piontek et al., 2021). Ultimately, this approach allows for the observation of aggregate effects, such as GDP losses transmisted through diverse channels and causal chains.
 Here, we succinctly summarize the current status of the climate change impacts integrated in WILIAM, along with ongoing developments and proposed additional features for the mid-term. This information is structured according to the WILIAM modules. For the moment no adaptation measures have been modelled. For details check each module description.
 
