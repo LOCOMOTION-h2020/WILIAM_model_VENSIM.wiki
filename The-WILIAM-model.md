@@ -37,7 +37,7 @@ The modular structure allows for flexibly testing, improving and expanding each 
 ### Transversal features
 * Open source (MIT license).
 * Modular structure. 
-* Detailed geographical coverage: multi-regional world model with 8 global regions and the integration of the 27 EU countries individually for some dimensions.
+* Detailed geographical coverage: multi-regional world model with 9 global regions being the EU27 splited by Member State for some dimensions.
 * Climate change impacts on capital stock and labour productivity.
 * The improvement in scenario assessment by integrating demand management policies across modules, particularly for passenger transport and diets.
 * A rich portfolio of conventional and heterodox policies (CO2 taxes, basic income, behavioural changes, working time reduction, recycling, etc.) aiming at being able to simulate a broad range of narratives, such as Green Growth, Green Deal and Post-growth/Degrowth.
