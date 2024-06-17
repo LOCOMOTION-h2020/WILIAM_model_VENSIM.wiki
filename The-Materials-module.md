@@ -4,23 +4,23 @@
    
    * 2.1 [Fossil fuel submodules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#fossil-fuel-submodules)
       
-   * 2.1.1 [Crude oil submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#crude-oil-submodule)
+     * 2.1.1 [Crude oil submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#crude-oil-submodule)
       
-   * 2.1.2 [Natural gas submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#natural-gas-submodule)
+     * 2.1.2 [Natural gas submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#natural-gas-submodule)
       
-   * 2.1.3 [Coal submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#coal-submodule)
+     * 2.1.3 [Coal submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#coal-submodule)
    
    * 2.2 [Metal submodules linked to economy](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#metal-submodules-linked-to-economy)
       
-   * 2.2.1 [Copper submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#copper-submodule)
+     * 2.2.1 [Copper submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#copper-submodule)
       
-   * 2.2.2 [Aluminium submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#aluminium-submodule)
+     * 2.2.2 [Aluminium submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#aluminium-submodule)
       
-   * 2.2.3 [Iron submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#iron-submodule)
+     * 2.2.3 [Iron submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#iron-submodule)
       
-   * 2.2.4 [Nickel submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#nickel-submodule)
+     * 2.2.4 [Nickel submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#nickel-submodule)
       
-   * 2.2.5 [Uranium submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#uranium-submodule)
+     * 2.2.5 [Uranium submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#uranium-submodule)
    
    * 2.3 [Material requirements of green energy technologies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#material-requirements-of-green-energy-technologies)
 
@@ -28,7 +28,7 @@
   
    * 3.1 [Equations for the metal module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#equations-for-the-metal-module)
       
-   * 3.1.1 [Iron, Copper, Aluminium and Nickel module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#iron-copper-aluminium-and-nickel-module)
+     * 3.1.1 [Iron, Copper, Aluminium and Nickel module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#iron-copper-aluminium-and-nickel-module)
   
    * 3.2 [Most relevant equations for the fossil fuel module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#most-relevant-equations-for-the-fossil-fuel-module)
 
