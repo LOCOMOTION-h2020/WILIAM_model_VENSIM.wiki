@@ -2,7 +2,7 @@
 2. [Submodules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#submodules)
 3. [Methodological approach](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#methodological-approach)
 
-  * 3.1 [The household submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-household-submodule)
+   * 3.1 [The household submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-household-submodule)
 
      * 3.1.1 [Household income and wealth](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#household-income-and-wealth)
 
@@ -12,7 +12,7 @@
 
      * 3.1.2 [Consumption of non-durables](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#consumption-of-non-durables)
 
-  * 3.2 [The government submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-government-submodule)
+   * 3.2 [The government submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-government-submodule)
 
      * 3.2.1 [Government revenue](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#government-revenue)
 
@@ -20,13 +20,13 @@
 
      * 3.2.3 [Total government revenue, expenditure and balance](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#total-government-revenue-expenditure-and-balance)
 
-  * 3.3 [The production/firms submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-productionfirms-submodule)
+   * 3.3 [The production/firms submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-productionfirms-submodule)
 
      * 3.3.1 [The input-output quantity model](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-input-output-quantity-model)
 
-  * 3.4 [International trade submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#international-trade-submodule)
+   * 3.4 [International trade submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#international-trade-submodule)
 
-  * 3.5 [Labour submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#labour-submodule)
+   * 3.5 [Labour submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#labour-submodule)
 
      * 3.5.1 [Value added, gross domestic product and net domestic product](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#value-added-gross-domestic-product-and-net-domestic-product)
 
@@ -34,7 +34,7 @@
 
      * 3.5.3 [The input-output price model and valuation (nominal/real terms, basic/purchaser prices)](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-input-output-price-model-and-valuation-nominalreal-terms-basicpurchaser-prices)
 
-  * 3.6 [Link economy-energy](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#link-economy-energy)
+   * 3.6 [Link economy-energy](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#link-economy-energy)
 
      * 3.6.1 [From economy to energy](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#from-economy-to-energy)
 
@@ -42,15 +42,15 @@
 
 4. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-sources)
 
-  * 4.1 [Data for the household/consumption submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-householdconsumption-submodule)
+   * 4.1 [Data for the household/consumption submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-householdconsumption-submodule)
 
-  * 4.2 [Data for the government submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-government-submodule)
+   * 4.2 [Data for the government submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-government-submodule)
 
-  * 4.3 [Data for the firms/production submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-firmsproduction-submodule)
+   * 4.3 [Data for the firms/production submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-firmsproduction-submodule)
 
-  * 4.4 [Data for the international trade submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-international-trade-submodule)
+   * 4.4 [Data for the international trade submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-international-trade-submodule)
 
-  * 4.5 [Data for the labour submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-labour-submodule)
+   * 4.5 [Data for the labour submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-for-the-labour-submodule)
 
 5. [Implemented policies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#implemented-policies)
 6. [Key outputs](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#key-outputs)
