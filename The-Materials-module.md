@@ -20,9 +20,9 @@
       
      * 2.2.4 [Nickel submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#nickel-submodule)
       
-     * 2.2.5 [Uranium submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#uranium-submodule)
+   * 2.3 [Uranium submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#uranium-submodule)
    
-   * 2.3 [Material requirements of green energy technologies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#material-requirements-of-green-energy-technologies)
+   * 2.4 [Material requirements of green energy technologies](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#material-requirements-of-green-energy-technologies)
 
 3. [Methodological approach](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module#methodological-approach)
   
