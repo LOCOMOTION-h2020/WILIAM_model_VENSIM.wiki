@@ -25,6 +25,8 @@ Despite all the scenario inputs modelled by default in the model, any user is we
 
 _/scenario_parameters/switches.xlsx_ includes options to (de)activate links inside the model. These switches have different technical purposes such as modularizing the model and help doing testing and validation. Hence, these switches are mainly used during model development and should not be considered scenario inputs when designing and running a scenario with the full model.  
 
+To explore further the process of designing and implementating scenarios in WILIAM, as well as to have a deeper knowledge of the concepts related to scenario methodology, the user is welcome to consult the _Guidelines for the design and implementation of scenarios in WILIAM_, available in Zenodo: https://zenodo.org/records/13906925.
+
 For a practical guide on how to run WILIAM, check the User Guide (WILIAM_User_Guide.pdf) distributed with the model.
 
 We will be happy to hear about any result using WILIAM at info.wiliam [@] uva.es.
