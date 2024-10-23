@@ -25,7 +25,7 @@ Despite all the scenario inputs modelled by default in the model, any user is we
 
 _/scenario_parameters/switches.xlsx_ includes options to (de)activate links inside the model. These switches have different technical purposes such as modularizing the model and help doing testing and validation. Hence, these switches are mainly used during model development and should not be considered scenario inputs when designing and running a scenario with the full model.  
 
-To explore further the process of designing and implementating scenarios in WILIAM, as well as to have a deeper knowledge of the concepts related to scenario methodology, the user is welcome to consult the _Guidelines for the design and implementation of scenarios in WILIAM_, available in Zenodo: https://zenodo.org/records/13906925.
+To explore further the process of designing and implementating scenarios in WILIAM, as well as to have a deeper knowledge of the concepts related to scenario methodology, the user is welcome to consult the _Guidelines for the design and implementation of scenarios in WILIAM_ (Gallego-Medina et al., 2024).
 
 For a practical guide on how to run WILIAM, check the User Guide (WILIAM_User_Guide.pdf) distributed with the model.
 
@@ -38,5 +38,6 @@ For more in-depth analyses, the [Vensim Exporting Datasets tool](https://www.ven
 
 # References
 * Böck, E., Eggler, L., Rohrer, M., Papagianni, S., Christodoulaki, R., & Taxeri, E. (2020). LOCOMOTION Deliverabe 8.1: Review of policy options to drive societies towards sustainability. https://www.LOCOMOTION-h2020.eu/.
+* Gallego-Medina, R., Wergles, N., Capellán-Pérez, Í., López-Muñoz, P., & Miguel González, L. J. (2024). Guidelines for the design and implementation of scenarios in WILIAM. Zenodo. https://doi.org/10.5281/zenodo.13897540
 * Luzzati T., Distefano T., Böck E., & Wergles N. (2021). LOCOMOTION Deliverable 8.2: Policy measures and objectives selection and formulation.
 * Markovska, N., Capellán-Perez, I., Gusheva, E., Duic, N., Wergles, N., Distefano, T., Denantes, O., (2021). LOCOMOTION Deliverable 8.3: Review of storylines applied in global environmental assessments.
