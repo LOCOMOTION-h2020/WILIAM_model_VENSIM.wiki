@@ -238,12 +238,13 @@ Figure: Final energy consumption GHG emissions.
  
 # Data sources
 A variety of sources was used to parametrize the Energy module: 
-* IEA extended energy balances (IEA, 2019)as primary data source for energy flows, parametrization, fuel shares etc.
+* IEA extended energy balances (IEA, 2019) as primary data source for energy flows, parametrization, fuel shares etc.
+* EXIOBASE 3 (Stadler et al, 2018) to translate economic demand (in USD) from the Economy module into final energy demand (in TJ)
 * JRC IDEES capacity (Mantzos, et al., 2018) database for supplementary capacity data in European countries
 * US Energy Information Administration as supplementary data source for energy transformation capacities (US EIA & EIA, 2020).
 * International Renewable Energy Agency (IRENA, 2022) 
 * Building energy demand in China  (Jiang, Yan, Hu, & Guo, 2016)
-* Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories (IPCC, 2019).
+* Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories (IPCC, 2019)
 
 # Implemented policies
 * Energy Efficiency Improvement
