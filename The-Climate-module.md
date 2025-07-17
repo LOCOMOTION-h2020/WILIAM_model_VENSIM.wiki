@@ -34,7 +34,7 @@ The Climate module in WILIAM can be subdivided in the following parts:
 * Climate variables modelling. The main subparts including in this part of the Climate module are based in C-ROADS simple climate model, which is an emulator of complex climate models (Capellán-Pérez et al., 2020; Fiddaman et al., 2018), and which has been adapted and integrated into WILIAM structure and requirements. This includes:
 
   * GHG cycles. The cycle of each GHG is modelled separately, as well as the interactions between cycles. The cycles included in WILIAM are the carbon cycle, CH4 (methane), N2O (nitrous oxide), PFCs (perfluorocarbons), SF6 (sulphur hexafluoride), and HFCs (hydrofluorocarbons).
-  * The modelling of climate variables. This includes the modelling of carbon (C) and other GHG gases concentration, to calculate the total radiative forcing of each gas. The main outputs of the climate module are the total radiative forcing, the mean global temperature change, the seal level rise and the ocean acidification.
+  * The modelling of climate variables. This includes the modelling of carbon (C) and other GHG gases concentration, to calculate the total radiative forcing of each gas. The main outputs of the climate module are the total radiative forcing, the mean global temperature change (relative to pre-industrial levels), the seal level rise and the ocean acidification.
 
 * Climate change impacts modelling, which includes:
 
