@@ -1,11 +1,13 @@
-
+Documentation of version 1.3 beta is found here (the Land module was called "Land and Water" module in previous versions)
 
 
 **1.	General description**
 
 
-The Land module is one of the eight modules belonging to the WILIAM model. A complete description of this module is found in Mediavilla et. al. 2025. 
+The Land module is the part of WILIAM tghat manages the issues related to land uses, food demand, crop production, forest extraction and land and agriculture related emissions. A complete description of this module is found in Mediavilla et. al. 2025.
+ 
 It is structured according to several submodules as shown in the Figure 1, which reflects, as well, the relationships of Land module with the rest of the WILIAM model. The Land module is working in 9 global regions (EU27, UK, CHINA, EASOC, INDIA, LATAM, RUSSIA, USMCA, and LROW).
+
 
 
 ![F1](https://github.com/user-attachments/assets/52b7052e-6e4c-4255-99d1-e32a4b82c47c)
