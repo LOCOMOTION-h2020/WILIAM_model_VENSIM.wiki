@@ -49,15 +49,15 @@ The Land module is structured into several submodules that are described in the 
 The Land Uses submodule calculates the available land by region by allocating it among 12 uses categories. These categories are primarily based on FAO's land uses classification with additions from land cover FAO categories to ensure completeness. 
 Figure 2 shows a diagram of the main variables calculated in this submodule. Land use changes are driven by the continuation of observed past trends and from the following factors:
 
-* •	Urban expansion (driven by population growth)
+* Urban expansion (driven by population growth)
 
-* •	Solar energy (driven by the demand for solar electricity)
+* Solar energy (driven by the demand for solar electricity)
 
-* •	Cropland loss due to sea level rise
+* Cropland loss due to sea level rise
 
-* •	Reforestation and forest plantations (driven by policies) 
+* Reforestation and forest plantations (driven by policies) 
 
-* •	New cropland (driven by the global shortage of crops)
+* New cropland (driven by the global shortage of crops)
 
 The Land Uses submodule is fundamentally based on the maintenance of trends of land evolution coupled with policies of demand and land protection. The allocation between the demands of different uses occurs within a dynamic of “all against all” competition in which priorities may be established. 
 
@@ -84,11 +84,11 @@ The agricultural production is calculated by multiplying the area dedicated to e
 
 WILIAM Land module considers various types of agricultural management. Developed regions are almost 100% based on high input industrial techniques, while developing nations still have significant shares of low inputs traditional agriculture. The rising price of fertilizers due to scarcity of natural gas and oil might also force farmers to produce with low inputs. The transition to regenerative ecological management might also be driven by policies adopted by governments. All these possibilities have been included by considering five types of agricultural management: 
 
-•	Industrial: high input agriculture. 
-•	Traditional: low input agricultural techniques based on extensive use of manual labor. 
-•	Low input:  low input agriculture that would result from the eventual lack of fertilizers.
-•	Regenerative: agriculture that uses advanced ecological techniques.
-•	In transition: agriculture that has started the transition to regenerative practices but has not completed it.
+* Industrial: high input agriculture. 
+* Traditional: low input agricultural techniques based on extensive use of manual labor. 
+* Low input:  low input agriculture that would result from the eventual lack of fertilizers.
+* Regenerative: agriculture that uses advanced ecological techniques.
+* In transition: agriculture that has started the transition to regenerative practices but has not completed it.
 
 The impact of climate change on crop yields is incorporated endogenously, drawing on the work published by Waldhoff et al.  
 and data on GHG concentrations from the WILIAM Climate module. Soil degradation on yields is also considered in a stylized way, according to FAO 2021 and Mutopo et al. 2011.  	
@@ -172,11 +172,9 @@ The global availability of crops (which is a signal that compares global crops p
 
 The Emissions submodule (Figure 9) dynamically calculates the following land-related GHG emissions:
 
-•	Agriculture, Forestry and Other Land Use (AFOLU) GHG emissions related to land use, 
-
-•	Emissions related to land use changes and forestry activities (LULUCF), 
-
-•	Agriculture emissions: fertilizers, rice cultivation and livestock (ruminants)
+* Agriculture, Forestry and Other Land Use (AFOLU) GHG emissions related to land use, 
+* Emissions related to land use changes and forestry activities (LULUCF), 
+* Agriculture emissions: fertilizers, rice cultivation and livestock (ruminants)
 
 CO2, CH4, and N2O emissions are endogenously calculated following the IPCC guidelines  (Eggleson et al. 2006).  The equations vary by land use, and consider the specificities of regional climate, vegetation, and soil conditions in each of the regions.
 LULUCF emissions are calculated based on the land use changes calculated in Land Uses submodule. In the case of those land use changes that imply carbon uptake (such as carbon stock increase, for example from grassland to forest), the time needed to reach the equilibrium in the   new state, is considered. 
@@ -240,52 +238,52 @@ The most relevant outputs of Land module are:
 
 For Diets and land products demand submodule: 
 
-•	Food availability 
-•	Food demand
-•	Land products demanded for food
+* Food availability 
+* Food demand
+* Land products demanded for food
 
 For Land uses submodule:
 
-•	Land use area by region
-•	Land use changes demanded
-•	New land for solar demanded
-•	Urban land density
-•	Cropland loss due to sea level rise by region
+* Land use area by region
+* Land use changes demanded
+* New land for solar demanded
+* Urban land density
+* Cropland loss due to sea level rise by region
 
 For Croplands and yields submodule:
 
-•	Land products available from croplands
-•	Area of crops
-•	Yields of crops
+* Land products available from croplands
+* Area of crops
+* Yields of crops
 
 For Forests submodule:
 
-•	All forests stock
-•	Forestry sustainability index global
-•	Forest carbon total stock
-•	Forest carbon dioxide total flow global
-•	Roundwood extracted
-•	Managed forest and plantations stock
+* Forests stock of living biomass
+* Forestry sustainability index global
+* Forest carbon total stock
+* Forest carbon dioxide total flow global
+* Roundwood extracted
+* Managed forest and plantations stock
 
 For Grasslands submodule:
 
-•	Carbon capture due to change to regenerative grasslands
-•	Share of grasslands under regenerative grasslands
+* Carbon capture due change in grassland management
+* Share of grasslands under each management
 
 For Emissions submodule:
 
-•	Agriculture emissions: 
-o	N2O (nitrous oxide) emissions from synthetic fertilizers application
-o	CH4 (methane) emissions from rice crops
-o	N2O (nitrous oxide) and CH4 (methane) emissions from livestock
-•	LULUCF (Land Use, Land-Use Change and Forestry) emissions, i.e., emissions from land use and land use changes, including cropland and grassland management practices.
+* Agriculture emissions: 
+* N2O (nitrous oxide) emissions from synthetic fertilizers application
+* CH4 (methane) emissions from rice crops
+* N2O (nitrous oxide) and CH4 (methane) emissions from livestock
+* LULUCF (Land Use, Land-Use Change and Forestry) emissions, i.e., emissions from land use and land use changes, including cropland and grassland management practices.
 
 For Biodiversity submodule:
 
-•	Biodiversity Habitat Index (BHI)
-•	Net Primary Production (NPP)
-•	Human Appropriated Net Primary Production (HANPP)
-•	Proportion of NPP appropriated by humans
+* Biodiversity Habitat Index (BHI)
+* Net Primary Production (NPP)
+* Human Appropriated Net Primary Production (HANPP)
+* Proportion of NPP appropriated by humans
 
 
 **References**
