@@ -201,13 +201,12 @@ To calculate NPP, exogenous productivity data for each type of land over the lan
 
  The BHI indicator is calculated by estimating the area of suitable forest habitat. To do this, the area provided by Land Use by region for managed forest and primary forest is reduced by the following impacts: area burned by forest fire, forest management, and land use changes. Each impact collects exogenous data and estimates recovery times that are integrated into the calculation of the affected area. Using the formula from Ferrier et al., (2004), the proportion of initial species that remain as a result of area changes is calculated. A final impact is applied to this indicator as a result of regionalised temperature increases.
 
-![eq2](https://github.com/user-attachments/assets/f8a05d04-8f08-48da-88c5-aa872c60d6c6)
 
+![eq2](https://github.com/user-attachments/assets/7107b7ae-2961-44a3-bd00-de20b8f7ae0f)
 
 
 Some of these indicators are used to estimate the current state of certain planetary boundaries, such as the integrity of the biosphere and changes in land systems. In the first case, total HANPP (HANPP luc + HANPP hav) is related to Holocene NPP (exogenous). In the second case, the control variable is forest extent, and to include its status, the area of suitable forest habitat has been used. This variable is compared with the original forest extent (exogenous). The limits of both planetary boundaries have been extracted from literature reviews such as (Richardson et al., 2023).
 
-![F10](https://github.com/user-attachments/assets/fe492adf-e4d2-4b8c-be3b-262bbd51b45e)
 
 **Figure 10:**  Biodiversity submodule: information flows. 
 
