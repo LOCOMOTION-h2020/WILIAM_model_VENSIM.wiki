@@ -208,6 +208,9 @@ To calculate NPP, exogenous productivity data for each type of land over the lan
 Some of these indicators are used to estimate the current state of certain planetary boundaries, such as the integrity of the biosphere and changes in land systems. In the first case, total HANPP (HANPP luc + HANPP hav) is related to Holocene NPP (exogenous). In the second case, the control variable is forest extent, and to include its status, the area of suitable forest habitat has been used. This variable is compared with the original forest extent (exogenous). The limits of both planetary boundaries have been extracted from literature reviews such as (Richardson et al., 2023).
 
 
+![F10](https://github.com/user-attachments/assets/041c1a05-0b8c-4fb4-9c28-3385ad4ccf70)
+
+
 **Figure 10:**  Biodiversity submodule: information flows. 
 
 
