@@ -1,4 +1,4 @@
-Documentation of version 1.3 beta is found  [here](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-Water-module)  (the Land module was called "Land and Water" module in previous versions)
+Documentation of version 1.3 beta is found  [here](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-and-water-module-(v1.3))  (the Land module was called "Land and Water" module in previous versions)
 
 
 **1.	General description**
