@@ -49,15 +49,15 @@ The Land module is structured into several submodules that are described in the 
 The Land Uses submodule calculates the available land by region by allocating it among 12 uses categories. These categories are primarily based on FAO's land uses classification with additions from land cover FAO categories to ensure completeness. 
 Figure 2 shows a diagram of the main variables calculated in this submodule. Land use changes are driven by the continuation of observed past trends and from the following factors:
 
-•	Urban expansion (driven by population growth)
+* •	Urban expansion (driven by population growth)
 
-•	Solar energy (driven by the demand for solar electricity)
+* •	Solar energy (driven by the demand for solar electricity)
 
-•	Cropland loss due to sea level rise
+* •	Cropland loss due to sea level rise
 
-•	Reforestation and forest plantations (driven by policies) 
+* •	Reforestation and forest plantations (driven by policies) 
 
-•	New cropland (driven by the global shortage of crops)
+* •	New cropland (driven by the global shortage of crops)
 
 The Land Uses submodule is fundamentally based on the maintenance of trends of land evolution coupled with policies of demand and land protection. The allocation between the demands of different uses occurs within a dynamic of “all against all” competition in which priorities may be established. 
 
