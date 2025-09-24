@@ -2,6 +2,8 @@
 
 
 **1.	General description**
+
+
 The Land module is one of the eight modules belonging to the WILIAM model. A complete description of this module is found in Mediavilla et. al. 2025. 
 It is structured according to several submodules as shown in the Figure 1, which reflects, as well, the relationships of Land module with the rest of the WILIAM model. The Land module is working in 9 global regions (EU27, UK, CHINA, EASOC, INDIA, LATAM, RUSSIA, USMCA, and LROW).
 
