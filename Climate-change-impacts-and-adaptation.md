@@ -43,9 +43,9 @@ The climate module computes indicators of climate change:
 ## Finance Module
 * Currently, the finance module does not include direct climate change impacts.
 
-## Land and Water Module
-* Currently, the land and water incorporates endogenous climate change impacts from sea level rise on agricultural land surface and on water availability.  
-* Efforts are underway to endogeneize the climate change impacts on crop yields. 
+## Land Module
+* The land module incorporates endogenous climate change impacts from sea level rise on agricultural land area.  
+* It includes climate change impacts on crop yields, with two options: based on climate change scenarios or endogenous temperature. 
 
 ## Energy Module
 * The energy module incorporates endogenous impacts on hydropower potential, through changes in evapotranspiration.
