@@ -38,7 +38,7 @@ The modular structure allows for flexibly testing, improving and expanding each 
 * **Climate**: The module converts emissions coming from the other modules in changes in main climate variables, such as mean temperature change and sea level rise. Climate change impacts on capital stock, labour productivity and crop yields
 
 ### Transversal features
-* Open source (MIT license).
+* Open source (MIT and CC licenses).
 * Modular structure. 
 * Detailed geographical coverage: multi-regional world model with 9 global regions being the EU27 splited by Member State for some dimensions.
 * Climate change impacts on capital stock and labour productivity.
