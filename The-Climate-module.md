@@ -6,7 +6,7 @@
 6. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module#references)
 
 # General description
-The Climate module is closely linked to the Land and Water modules, which is structured according to the submodules shown in the Land Use module. Below, in the zoom of the previously mentioned figure, it is possible to see the link of the Climate module with the rest of the modules and submodules of WILIAM, including also the Society, Economy and Energy modules.
+The Climate module is closely linked to the Land module, which is structured according to the submodules shown in the Land Use module. Below, in the zoom of the previously mentioned figure, it is possible to see the link of the Climate module with the rest of the modules and submodules of WILIAM, including also the Society, Economy and Energy modules.
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/47f8bc95-e1f5-402a-8040-35653740129c)
 
