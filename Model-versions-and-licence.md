@@ -4,7 +4,7 @@ From then, the following versions (Vensim) have been released incorporating a se
 
 * [1.2 BETA (Vensim)](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/1.2-BETA-(Vensim)) (12/01/2023). 
 * [1.3 BETA (Vensim)](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/1.3-BETA-(Vensim)). (03/13/2024)
-* [1.4 (Vensim)] (09/30/2025)
+* 1.4 (Vensim) (09/30/2025)
 
 Licence for versions 1.1, 1.2 and 1.3 of WILIAM (Vensim) is MIT and its full description is available [here](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Licence-2019%E2%80%902023).License for version 1.4 (Vensim) is Creati Commons CC-BY-NC-SA.
 
