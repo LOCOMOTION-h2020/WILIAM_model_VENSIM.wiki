@@ -699,76 +699,6 @@ Regarding the labour market submodule, the three main data sources for the econo
 
 For the unemployment term, data for effective unemployment rate and natural rate of unemployment (NAIRU) are obtained from the AMECO database at EUROSTAT, that covers relevant databases for macroeconomic modelling of the EU countries. In this case, annual data for EU27 countries and non-EU countries as Montenegro, North-Macedonia, Serbia, Turkey, Iceland, Norway, Switzerland, Australia, New Zealand, Australia and United States is provided for the years 1995 to 2019. Besides that, other general aggregate variables are used. That comprises the inflation rate or consumer price index (for P_(k,t)^CP) which is obtained from OECD database (Consumer price indices (CPIs) - Complete database, (https://stats.oecd.org/) and goes from the year 1995 to 2018. This last variable is specified as an index with base or reference year being set up at 2015.
 
-# Implemented policies
-In this section we list some of the policies parameters of the economic module.
-* Interest rate paid for debt (units: rate).
-* Exogenous Government deficit/surplus to the GDP.
-* Average hours worked per worker (units: millions).
-* Tax rate on operating surplus (benefits) (units: rate).
-* Net tax rate on output (units: rate).
-* Tax rate on products of the base year (t=0) (units: rate).
-* Tax rate for domestic products (units: rate).
-* Tax rate for imported products (units: rate).
-* Tax rate on income by region, household type and year (units: rate).
-* Tax rates on wealth respectively (units: rate).
-
-# Key outputs
-* Change in the stock of gross debt.
-* Effect of capital consumption due to damages.
-* Actual capital stock in real terms.
-* Consumption of appliances.
-* Consumption of durable goods by region.
-* Household energy demand by fuel.
-* Consumption of housing services.
-* Expenditure on energy and transportation.
-* Total household consumption of non-durable non-energy goods.
-* Consumption of non-durable goods.
-* Expenditure in current prices for private transport.
-* Total expenditure for private transport.
-* Expenditure in current prices for public transport.
-* Total expenditure in public transport.
-* Total consumption.
-* Total consumption of vehicles in real terms.
-* Consumption of vehicles.
-* Consumption by category.
-* Disposable income.
-* Total employment (units: thousands).
-* Employment (units: thousands).
-* Exports in real terms.
-* Final demand in real terms at basic prices.
-* Final demand in real terms at purchaser prices.
-* Gross Domestic Product in real terms.
-* Real gross fixed capital formation at purchaser prices.
-* Ratio of government deficit/surplus to GDP (units: rate).
-* Government actual deficit/surplus at the end of the period.
-* Actual value of government expenditure at the end of the period.
-* Government revenue.
-* Gross operating surplus in real terms.
-* Gross value added in real terms.
-* Imports in real terms.
-* Labour compensation in real terms.
-* Net Domestic Product.
-* Output in real terms.
-* Consumer price index (units: index).
-* Production price (units: index).
-* Unemployment rate (units: rate). 
-
-# References
-* Auerbach, A. J., & Gorodnichenko, Y. (2012). Measuring the Output Responses to Fiscal Policy. American Economic Journal: Economic Policy, 4(2), 1–27. https://doi.org/10.1257/pol.4.2.1
-* Böhringer, C., García-Muros, X., & González-Eguino, M. (2019). A Progressive Environmental Tax Reform for Spain. Economics of Energy & Environmental Policy, 8(2), 141–160. https://www.jstor.org/stable/26780610
-* Campbell, J. Y., & Mankiw, N. G. (1991). The response of consumption to income: A cross-country investigation. European Economic Review, 35(4), 723–756. https://doi.org/https://doi.org/10.1016/0014-2921(91)90033-F
-* Capellán-Pérez, I., de Blas, I., Nieto, J., de Castro, C., Miguel, L. J., Carpintero, Ó., Mediavilla, M., Lobejón, L. F., Ferreras-Alonso, N., Rodrigo, P., Frechoso, F., & Álvarez-Antelo, D. (2020). MEDEAS: a new modeling framework integrating global biophysical and socioeconomic constraints. Energy & Environmental Science, 13(3), 986–1017. https://doi.org/10.1039/C9EE02627D
-* Carroll, C. D. (1996). Buffer-Stock Saving and the Life Cycle/Permanent Income Hypothesis. National Bureau of Economic Research Working Paper Series, No. 5788. https://doi.org/10.3386/w5788
-* Carroll, C., & Kimball, M. (1995). On the Concavity of the Consumption Function. https://EconPapers.repec.org/RePEc:wpa:wuwpma:9503003
-* Eggertsson, G. B., & Krugman, P. (2012). Debt, Deleveraging, and the Liquidity Trap: A Fisher-Minsky-Koo Approach*. The Quarterly Journal of Economics, 127(3), 1469–1513. https://doi.org/10.1093/qje/qjs023
-* Fisher, J. D., D. S. Johnson, T. M. Smeeding and J. P. Thompson (2020), “Estimating the Marginal Propensity to Consume Using the Distributions of Income, Consumption, and Wealth”, Journal of Macroeconomics, Vol. 65.
-* Jappelli, T., & Pistaferri, L. (2020). Reported MPC and Unobserved Heterogeneity. American Economic Journal: Economic Policy, 12(4), 275–297. https://doi.org/10.1257/pol.20180420
-* Kratena, K., Streicher, G., Salotti, S., Sommer, M., & Valderas Jaramillo, J. (2017). FIDELIO 2: Overview and theoretical foundations of the second version of the Fully Interregional Dynamic Econometric Long-term Input- Output model for the EU-27. https://doi.org/10.2760/313390
-* D. Krueger, K. Mitman, F. Perri, (2016). Macroeconomics and Household Heterogeneity. Editor(s): John B. Taylor, Harald Uhlig, Handbook of Macroeconomics, Elsevier, Volume 2, Pages 843-921. https://doi.org/10.1016/bs.hesmac.2016.04.003. 
-* Luengo-Prado, J. M. (2006). Durables, nondurables, down payments and consumption excesses. Journal of Monetary Economics, 53(7), 1509–1539. https://doi.org/https://doi.org/10.1016/j.jmoneco.2005.05.010
-* Sarantis, N., & Stewart, C. (2003). Liquidity constraints, precautionary saving and aggregate consumption: an international comparison. Economic Modelling, 20(6), 1151–1173. https://doi.org/https://doi.org/10.1016/S0264-9993(02)00080-9
-* United Nations. (2010). System of National Accounts 2008. United Nations. https://doi.org/10.18356/4fa11624-en
-* van de Ven, D.-J., González-Eguino, M., & Arto, I. (2018). The potential of behavioural change for climate change mitigation: a case study for the European Union. Mitigation and Adaptation Strategies for Global Change, 23(6), 853–886. https://doi.org/10.1007/s11027-017-9763-y
 
 
 
@@ -810,15 +740,69 @@ It is a maximum level of indebtedness that serves to restrict the demand for veh
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/16b74ef1-d2ab-48ed-873f-52bbba1c6858)
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/3f9fb552-f1ca-494e-9e74-16b77dcce672)
 
+
 # Data sources
 Data for EU countries are from Eurostat: https://ec.europa.eu/eurostat/en/web/main/data/database. For regions outside the European Union, an extrapolation has been made based on population and financial values of households in low-income countries in Europe.
 
 # Implemented policies
+In this section we list some of the policies parameters of the economic module.
+* Interest rate paid for debt (units: rate).
+* Exogenous Government deficit/surplus to the GDP.
+* Average hours worked per worker (units: millions).
+* Tax rate on operating surplus (benefits) (units: rate).
+* Net tax rate on output (units: rate).
+* Tax rate on products of the base year (t=0) (units: rate).
+* Tax rate for domestic products (units: rate).
+* Tax rate for imported products (units: rate).
+* Tax rate on income by region, household type and year (units: rate).
+* Tax rates on wealth respectively (units: rate).
 * Base interest rate (interest rate of government debt).
 * Ratio of maximum annual loan payment over disposable income.
 * Maximum years to repay a loan.
 
+
+
+
 # Key outputs
+* Change in the stock of gross debt.
+* Effect of capital consumption due to damages.
+* Actual capital stock in real terms.
+* Consumption of appliances.
+* Consumption of durable goods by region.
+* Household energy demand by fuel.
+* Consumption of housing services.
+* Expenditure on energy and transportation.
+* Total household consumption of non-durable non-energy goods.
+* Consumption of non-durable goods.
+* Expenditure in current prices for private transport.
+* Total expenditure for private transport.
+* Expenditure in current prices for public transport.
+* Total expenditure in public transport.
+* Total consumption.
+* Total consumption of vehicles in real terms.
+* Consumption of vehicles.
+* Consumption by category.
+* Disposable income.
+* Total employment (units: thousands).
+* Employment (units: thousands).
+* Exports in real terms.
+* Final demand in real terms at basic prices.
+* Final demand in real terms at purchaser prices.
+* Gross Domestic Product in real terms.
+* Real gross fixed capital formation at purchaser prices.
+* Ratio of government deficit/surplus to GDP (units: rate).
+* Government actual deficit/surplus at the end of the period.
+* Actual value of government expenditure at the end of the period.
+* Government revenue.
+* Gross operating surplus in real terms.
+* Gross value added in real terms.
+* Imports in real terms.
+* Labour compensation in real terms.
+* Net Domestic Product.
+* Output in real terms.
+* Consumer price index (units: index).
+* Production price (units: index).
+* Unemployment rate (units: rate). 
 * Households' capital stock
 * Households' financial assets
 * Households' financial liabilities
@@ -826,8 +810,22 @@ Data for EU countries are from Eurostat: https://ec.europa.eu/eurostat/en/web/ma
 * Households' property income received
 * Households' net wealth
 
-
-
+# References
+* Auerbach, A. J., & Gorodnichenko, Y. (2012). Measuring the Output Responses to Fiscal Policy. American Economic Journal: Economic Policy, 4(2), 1–27. https://doi.org/10.1257/pol.4.2.1
+* Böhringer, C., García-Muros, X., & González-Eguino, M. (2019). A Progressive Environmental Tax Reform for Spain. Economics of Energy & Environmental Policy, 8(2), 141–160. https://www.jstor.org/stable/26780610
+* Campbell, J. Y., & Mankiw, N. G. (1991). The response of consumption to income: A cross-country investigation. European Economic Review, 35(4), 723–756. https://doi.org/https://doi.org/10.1016/0014-2921(91)90033-F
+* Capellán-Pérez, I., de Blas, I., Nieto, J., de Castro, C., Miguel, L. J., Carpintero, Ó., Mediavilla, M., Lobejón, L. F., Ferreras-Alonso, N., Rodrigo, P., Frechoso, F., & Álvarez-Antelo, D. (2020). MEDEAS: a new modeling framework integrating global biophysical and socioeconomic constraints. Energy & Environmental Science, 13(3), 986–1017. https://doi.org/10.1039/C9EE02627D
+* Carroll, C. D. (1996). Buffer-Stock Saving and the Life Cycle/Permanent Income Hypothesis. National Bureau of Economic Research Working Paper Series, No. 5788. https://doi.org/10.3386/w5788
+* Carroll, C., & Kimball, M. (1995). On the Concavity of the Consumption Function. https://EconPapers.repec.org/RePEc:wpa:wuwpma:9503003
+* Eggertsson, G. B., & Krugman, P. (2012). Debt, Deleveraging, and the Liquidity Trap: A Fisher-Minsky-Koo Approach*. The Quarterly Journal of Economics, 127(3), 1469–1513. https://doi.org/10.1093/qje/qjs023
+* Fisher, J. D., D. S. Johnson, T. M. Smeeding and J. P. Thompson (2020), “Estimating the Marginal Propensity to Consume Using the Distributions of Income, Consumption, and Wealth”, Journal of Macroeconomics, Vol. 65.
+* Jappelli, T., & Pistaferri, L. (2020). Reported MPC and Unobserved Heterogeneity. American Economic Journal: Economic Policy, 12(4), 275–297. https://doi.org/10.1257/pol.20180420
+* Kratena, K., Streicher, G., Salotti, S., Sommer, M., & Valderas Jaramillo, J. (2017). FIDELIO 2: Overview and theoretical foundations of the second version of the Fully Interregional Dynamic Econometric Long-term Input- Output model for the EU-27. https://doi.org/10.2760/313390
+* D. Krueger, K. Mitman, F. Perri, (2016). Macroeconomics and Household Heterogeneity. Editor(s): John B. Taylor, Harald Uhlig, Handbook of Macroeconomics, Elsevier, Volume 2, Pages 843-921. https://doi.org/10.1016/bs.hesmac.2016.04.003. 
+* Luengo-Prado, J. M. (2006). Durables, nondurables, down payments and consumption excesses. Journal of Monetary Economics, 53(7), 1509–1539. https://doi.org/https://doi.org/10.1016/j.jmoneco.2005.05.010
+* Sarantis, N., & Stewart, C. (2003). Liquidity constraints, precautionary saving and aggregate consumption: an international comparison. Economic Modelling, 20(6), 1151–1173. https://doi.org/https://doi.org/10.1016/S0264-9993(02)00080-9
+* United Nations. (2010). System of National Accounts 2008. United Nations. https://doi.org/10.18356/4fa11624-en
+* van de Ven, D.-J., González-Eguino, M., & Arto, I. (2018). The potential of behavioural change for climate change mitigation: a case study for the European Union. Mitigation and Adaptation Strategies for Global Change, 23(6), 853–886. https://doi.org/10.1007/s11027-017-9763-y
 
 
 
