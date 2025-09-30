@@ -6,28 +6,15 @@
 6. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module#references)
 
 # General description
-The Climate module is closely linked to the Land module, which is structured according to the submodules shown in the Land Use module. Below, in the zoom of the previously mentioned figure, it is possible to see the link of the Climate module with the rest of the modules and submodules of WILIAM, including also the Society, Economy and Energy modules.
+The Climate module is closely linked to the Land and Energy modules, that send to it all the GHG emissions. 
 
-![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/47f8bc95-e1f5-402a-8040-35653740129c)
-
-Figure: Interactions of the climate module with the rest of the WILIAM model.
-
-The interactions of the Climate module with the rest of the model (Figure 42) are the following:
+The interactions of the Climate module with the rest of the model are the following:
 
 * With Energy: The Climate module takes the emissions related to fossil fuel uses (transport, energy consumption, etc.) calculated in the Energy submodule.
-* With Land: The Climate module takes the emissions related to agriculture, land use change, and forestry emissions. From the submodule “LULUCF and agriculture emissions submodule”. 
-* Climate change impacts: it provides with the change in main climate variables, such as global and regional mean temperature changes. This allows to estimate climate change impacts in several modules through damage functions. In particular with the Economy, Water, Land and Society modules.  In this case, the direction in this case is “FROM” the Climate module to the rest of the modules affected. 
+* With Land: The Climate module takes the emissions related to agriculture, land use change, and forestry emissions. 
+ 
+Climate modelu calculates the change impacts: it provides with the change in main climate variables, such as global and regional mean temperature changes. This allows to estimate climate change impacts in several modules through damage functions. In particular with the Economy, Water, Land and Society modules.  In this case, the direction in this case is “FROM” the Climate module to the rest of the modules affected. 
 
-The Climate module in WILIAM can be subdivided in the following parts:
-
-* Energy, agriculture and LULUCF emissions.  The emissions coming from energy, economy and land modules enter in the climate module as inputs. The different emissions calculated endogenously in WILIAM can be seen in Figure below.
-
-  * CO2 emissions due to land use changes
-  * CO2 emissions/uptake due to change in the type of management of cropland and in grassland. 
-  * CO2 emissions/uptake derived from forestry practices.
-  * CO2, N2O, and CH4 emissions from energy consumptions (including transport).
-  * CH4 emissions related to agriculture activities (rice cultivation, livestock: manure management and enteric fermentation) 
-  * N2O emissions related to agriculture activities (livestock: manure management, and synthetic fertilizers)
 
   The greenhouse (GHG) emissions not calculated endogenously are consistent with the RCP scenarios (Representative Concentration Pathways).
 
@@ -39,7 +26,8 @@ The Climate module in WILIAM can be subdivided in the following parts:
 * Climate change impacts modelling, which includes:
 
   * Regionalisation of climate variables at each climate zone, to model impacts considering the heterogeneity of climate in different areas of the Earth. 
-  * Modelling of impacts on forests (on Net Primary Productivity), on water availability, on the land area occupied due to sea level rise, and in crop yields. This part links the Climate module with the “Land and Water” modules.
+  * Modelling of impacts on crop yields and on the land loss due to sea level rise. This part links the Climate module with the Land module.
+  * Impacts of climate change on the economy and demography are modelled in Economy and Demography modules respectively.
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/eed35bf1-dc33-4c4e-a11c-67f56c4cc9bb)
 
