@@ -774,7 +774,7 @@ In this section we list some of the policies parameters of the economic module.
 
 
 
-### The Finance submodule
+# The Finance submodule
 
 # General description
 The Finance module of the WILIAM model aims to simulate the evolution of household wealth over time. In doing so, it affects their demand decisions and imposes financial constraints on the purchase of vehicles and housing. This module can simulate scenarios in all 35 WILIAM regions. For most European regions the module is disaggregated into 60 household types (as explained in the section on the Economy module). For those where no data were available, a single representative household has been used. 
