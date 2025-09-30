@@ -12,11 +12,13 @@ WILIAM is a system dynamics policy-simulation model, descendent from the MEDEAS 
 The goal is to address some key limitations of the IAM field, such as: an often too simplistic representation of the economic processes; the absence of the social, material and financial dimensions; the assumption of very high (renewable and non-renewable) energy potentials; the neglect of metabolic implications of future energy investments (ie, EROI); address challenges of 100% renewables systems (notably variability RES); and capture main interactions between different dimensions.
 At the core of development motivation is also the possibility to simulate different sustainability strategies (Green Growth, Postgrowth, etc.) which has motivated the inclusion of conventional and heterogenous policies.
 
-WILIAM comprises 8 modules of Earth and human systems: (1) Demography, (2) Society, (3) Economy, (4) Finance, (5) Energy, (6) Materials, (7) Land and Water, and (8) Climate. **Figure 1** shows the structure overview with the main linkages between modules. Different modules reach different levels of detail and complexity. WILIAM starts to run in 2005 and typically runs until 2060, although the simulation horizon may be extended to 2100. WILIAM is a multiregional model which blends top-down and bottom-up (end-use) modelling approaches, and it integrates knowledge and methods from different disciplines aiming to capture the main dynamics between human and natural systems. WILIAM follows a complex system approach, in which the interactions between dimensions are more relevant than the complexity within each module. System Dynamics allows to capture complex feedback loops and nonlinear relationships among social, economic, and environmental variables. 
+WILIAM comprises 8 modules of Earth and human systems: (1) Demography, (2) Society, (3) Economy, (4) Finance, (5) Energy, (6) Materials, (7) Land  and (8) Climate. **Figure 1** shows the structure overview with the main linkages between modules. Different modules reach different levels of detail and complexity. WILIAM starts to run in 2005 and typically runs until 2060, although the simulation horizon may be extended to 2100. WILIAM is a multiregional model which blends top-down and bottom-up (end-use) modelling approaches, and it integrates knowledge and methods from different disciplines aiming to capture the main dynamics between human and natural systems. WILIAM follows a complex system approach, in which the interactions between dimensions are more relevant than the complexity within each module. System Dynamics allows to capture complex feedback loops and nonlinear relationships among social, economic, and environmental variables. 
 
 This comprehensive integration is particularly relevant when modelling disruptive scenarios involving significant shifts in economic structure, social values, norms, and individual behaviour. Indeed, the ultimate goal of WILIAM is to explore the social, economic, and environmental implications at the global and regional levels of long-term socio-ecological transition pathways, considering biophysical planetary limits as well as socio-economic constraints. The validation of the model has been carried out up to 2050 following several of the usual validation procedures of models in system dynamics (Barlas, 1996; Sterman, 2000). The historical data has been used for a first validation, and the results will also be compared with other models. 
 
-![WILIAM 1 3 BETA](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/c027a369-0319-4fd0-85f8-3ea71ec962d8)
+
+![diagrama_wiliam](https://github.com/user-attachments/assets/b4e1c3c3-85a6-4201-aef3-654f7854cb30)
+
 **_Figure 1: WILIAM (v1.3) inter-module diagram_**
 
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/12a95ecc-4e08-4a80-af03-a95730523ebb)
@@ -26,7 +28,7 @@ This comprehensive integration is particularly relevant when modelling disruptiv
 
 ### Modules
 
-The modular structure allows for flexibly testing, improving and expanding each module without impairing the robustness of the models as a whole:
+The modular structure allows for flexibly testing, improving and expanding each module without impairing the robustness of the models as a whole. The user can choose to run WILIAM with all its modules or without one or several modules:
 
 * **Demography**: allows to develop comprehensive scenarios of regional population evolution (including household’s heterogeneity) feeding economy, given exogenous assumptions.
 * **Society**: includes indicators of inequality (Gini), development (HDI) and a stylized education submodule.
@@ -38,7 +40,7 @@ The modular structure allows for flexibly testing, improving and expanding each 
 * **Climate**: The module converts emissions coming from the other modules in changes in main climate variables, such as mean temperature change and sea level rise. Climate change impacts on capital stock, labour productivity and crop yields
 
 ### Transversal features
-* Open source (MIT and CC licenses).
+* Open source (Creative Commons CC-BY-NC-SH license).
 * Modular structure. 
 * Detailed geographical coverage: multi-regional world model with 9 global regions being the EU27 splited by Member State for some dimensions.
 * Climate change impacts on capital stock and labour productivity.
