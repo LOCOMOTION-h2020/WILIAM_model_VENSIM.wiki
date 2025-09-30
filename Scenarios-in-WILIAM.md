@@ -21,6 +21,12 @@ All these policies are gathered in a common file (_/scenario_parameters/scenario
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/54ec6aaf-d4c9-47b3-a71e-e7453e240f19)
 _View of the list_policies_hypotheses sheet in the scenario_parameters-xlsx file. Here the user can find a general description of the policies modelled in WILIAM and how to modify the inputs in order to design new scenarios._
 
+
+WILIAM 1.4 is still BETA as it has not been fully validated, although the level of confidence with relation to previous version has much increased.   
+The by-default parametrization of the model does not consist of a fully consistently set of scenario inputs, although in general the default parametrization corresponds to current trends (dynamic), current levels (static) or sometimes convergence to "expert-judgement"-based" averages in the long-term. Any user wishing to use the model must configure their own baseline, ensuring consistency across all scenario inputs. The reference scenario available by-default when downloading the model should not be interpreted as a Business-as-Usual (BAU) or baseline scenario.
+    
+Although the model begins to simulate in 2005, some modules (such as the economy module) are initialized in 2015 (data constraints), so the reference year of the model is 2015 and since that year is projection period.
+
 Despite all the scenario inputs modelled by default in the model, any user is welcome to model their own policies and hypotheses, and if any part of the structure of the model does not suits its narrative/purpose (which may be especially the case for exploring radical transformation futures), he/she is also welcome to modify the structure of the model.
 
 _/scenario_parameters/switches.xlsx_ includes options to (de)activate links inside the model. These switches have different technical purposes such as modularizing the model and help doing testing and validation. Hence, these switches are mainly used during model development and should not be considered scenario inputs when designing and running a scenario with the full model.  
