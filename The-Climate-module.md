@@ -29,9 +29,6 @@ Climate modelu calculates the change impacts: it provides with the change in mai
   * Modelling of impacts on crop yields and on the land loss due to sea level rise. This part links the Climate module with the Land module.
   * Impacts of climate change on the economy and demography are modelled in Economy and Demography modules respectively.
 
-![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/eed35bf1-dc33-4c4e-a11c-67f56c4cc9bb)
-
-Figure: Structure and main parts of the Climate module.
 
 Finally, five tipping points are also assessed in the Climate Module, with increasing probabilities depending on the temperature increase in future climate. Specifically, the Atlantic Meridional Overturning Circulation (AMOC) weakening is a tipping point that can be activated and has impacts in regional temperature changes in the northern hemisphere, with low probability. The other modelled tipping points are the Melt of the Greenland Ice Sheet, the Disintegration of the West Antarctic Ice Sheet, the Dieback of the Amazon Rainforest and the Shift to a more persistent El Niño Southern Oscillation. On the other hand, the permafrost tipping points whose effects will feed directly into the carbon and methane cycles is by default deactivated due to its uncertainty. 
 
