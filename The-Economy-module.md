@@ -706,7 +706,7 @@ For the unemployment term, data for effective unemployment rate and natural rate
 
 # The Finance submodule
 
-# General description
+## General description
 The Finance submodule of the WILIAM model aims to simulate the evolution of household wealth over time. In doing so, it affects their demand decisions and imposes financial constraints on the purchase of vehicles and housing. This submodule can simulate scenarios in all 35 WILIAM regions. For most European regions the submodule is disaggregated into 60 household types (as explained in the section on the Economy module). For those where no data were available, a single representative household has been used. 
 
 Depending on the accumulated assets and liabilities, the property income that households receive or pay is calculated. This property income in turn serves to calculate households' disposable income, which is used to calculate gross savings that will change households' assets and liabilities, thus closing the feedback loop between the Finance and Economy modules.
@@ -717,7 +717,7 @@ On the other hand, there is a specific connection with transport so that the Fin
 
 Figure: Financial submodule relationships with other modules and submodules.
 
-# Methodological approach
+## Methodological approach
 The main equations of the model are represented below. The units of the model variables are $ for flows and $/year for stocks. First, the net wealth (_NW_) of a period is that of the previous period plus gross savings (_S_), plus the revaluation (_rev_) of real assets, less the depreciation (_dep_) of those assets. Given a certain ratio of liabilities to assets. (_c_), the net wealth and the amount of household assets and liabilities are as follows:
 
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/db20978d-23f3-48f4-83c8-089e20692116)
@@ -741,7 +741,7 @@ It is a maximum level of indebtedness that serves to restrict the demand for veh
 ![image](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/3f9fb552-f1ca-494e-9e74-16b77dcce672)
 
 
-# Data sources
+## Data sources for the Finance Submodule
 Data for EU countries are from Eurostat: https://ec.europa.eu/eurostat/en/web/main/data/database. For regions outside the European Union, an extrapolation has been made based on population and financial values of households in low-income countries in Europe.
 
 # Implemented policies
