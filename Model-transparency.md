@@ -1,13 +1,5 @@
-The development of a shared database is a key part of the project, as it aims to provide a reliable and transparent mean that gives an overview on the Symbols used in the WILIAM model, their metadata and their continuous update, both for the modellers involved in the development of the WILIAM model, as well as for external users. The shared database also aims to provide a mean for the organisation of information for the dissemination of project outputs.  
-The shared database and open database management system developed in the LOCOMOTION project consists of three different parts: 
 
-* The first part of the database, which is called Data Dictionary, includes information on the Symbols developed within the project (variables, historical data, constants, parameters, scenario parameters, etc.) and used in the models and information related to their metadata, as well as acronyms, semantic rules, etc. A specific protocol has been defined for the Data Dictionary in order to validate modifications based on the roles of users. The purpose of the Data Dictionary is to enhance the transparency of the model by disclosing all the Symbols and data sources used.
-* The second and third part of the database of the narrative description of simulated scenarios and the main output variables of WILIAM include information on the narrative description of selected storylines and selected simulated scenarios and the necessary details to access the inputs used for these scenarios, as well as, the future projections of the main output variables of the model for selected simulated scenarios. The purpose of the database of the narrative description of simulated scenarios and the main output variables of WILIAM is to be used as an instrument for dissemination of the results of WILIAM.
+WILIAM is basesd on a transparent phylosophy that allows users to access all the data and parameters of the model. All the data of the model is located in excel files in folder/model_parameters/"module_name". These excel files can be modified, but we do not recomend any changes, since the consistency and calibration of the model would be disrupted and results cannot be guaranteed.
 
-These databases are related to v1.1 of the WILIAM model.
+The variables that define scenarios are located in /scenario_parameters/scenario_parameters.xlsx  file and can be modified by useds to create customized scenarios. A detailed description of the policies and scenario parameters is found in the tabs of this file. 
 
-## Accesibility
-
-The Data Dictionary web application is currently hosted in CRES servers with URL: http://www.cres.gr/LOCOMOTION_client. The Data Dictionary is accessible in the LOCOMOTION project website with URL: https://www.locomotion-h2020.eu/locomotion-models/database/. 
-
-The web application of the Database of the main output variables of WILIAM is currently hosted in CRES servers with URL: http://www.cres.gr/LOCOMOTION_scenarios. The Database is available in the LOCOMOTION project website with URL: https://www.locomotion-h2020.eu/locomotion-models/database/.
