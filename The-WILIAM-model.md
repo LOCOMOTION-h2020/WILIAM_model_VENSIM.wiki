@@ -19,7 +19,7 @@ This comprehensive integration is particularly relevant when modelling disruptiv
 
 ![diagrama_wiliam](https://github.com/user-attachments/assets/b4e1c3c3-85a6-4201-aef3-654f7854cb30)
 
-**_Figure 1: WILIAM (v1.3) inter-module diagram_**
+**_Figure 1: WILIAM (v1.4) inter-module diagram_**
 
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/12a95ecc-4e08-4a80-af03-a95730523ebb)
 **_Figure 2: WILIAM regions. For some modules, the EU27 is further disaggregated by member state._**
@@ -40,7 +40,7 @@ The modular structure allows for flexibly testing, improving and expanding each 
 * **Climate**: The module converts emissions coming from the other modules in changes in main climate variables, such as mean temperature change and sea level rise. Climate change impacts on capital stock, labour productivity and crop yields
 
 ### Transversal features
-* Open source (Creative Commons CC-BY-NC-SH license).
+* Open source (Creative Commons CC-BY-NC-SA license).
 * Modular structure. 
 * Detailed geographical coverage: multi-regional world model with 9 global regions being the EU27 splited by Member State for some dimensions.
 * Climate change impacts on capital stock and labour productivity.
