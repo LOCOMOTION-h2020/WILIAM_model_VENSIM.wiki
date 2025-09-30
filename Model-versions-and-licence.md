@@ -8,7 +8,7 @@ From then, the following versions (Vensim) have been released incorporating a se
 
 
 MIT licence description is available [here](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Licence-2019%E2%80%902023).
-The descrioption of Creative Commons licence is found [here](https://creativecommons.org/share-your-work/cclicenses/) .
+The description of Creative Commons licence is found [here](https://creativecommons.org/share-your-work/cclicenses/) .
 
 # How to cite?
 Cite the 2 below references (_Lifi et al 2023_ and _Samsó et al 2023_) and the ZENODO appropiate reference depending on the model version (https://zenodo.org/records/10813034).
