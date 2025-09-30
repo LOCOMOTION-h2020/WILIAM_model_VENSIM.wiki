@@ -1,19 +1,5 @@
 1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#general-description)
 
-  * 1.1 [Society Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#society-module)
-
-  * 1.2 [Demography Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#demography-module)
-
-  * 1.3 [Economy Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#economy-module)
-
-  * 1.4 [Finance Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#finance-module)
-
-  * 1.5 [Land and Water Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#land-and-water-module)
-
-  * 1.6 [Energy Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#energy-module)
-
-  * 1.7 [Materials Module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#materials-module)
-
 2. [Further information](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#further-information)
 
 3. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#references)
@@ -31,7 +17,7 @@ The climate module computes indicators of climate change:
 
 ## Demography Module
 * Currently, the demography module includes a feature linking CO2 emissions with life expectancy; however, these impacts have not been validated and are deactivated by default.
-* Planned climate change impacts to be incorporated in further work include the effects of temperature change on mortality rates.
+* Effects of temperature change on mortality rates are modelled but are only partially validated and are deactivated by default..
 
 ## Economy Module
 * Currently, the economy module incorporates endogenous climate change impacts on capital stock and labor productivity. However, these impacts are deactivated by default pending validation of their interrelationships with economic dynamics.
@@ -40,19 +26,12 @@ The climate module computes indicators of climate change:
 * Efforts are underway to enhance the full validation of these impacts.
 * More information of the methodology followed to integrate these impacts is included in (López-Muñoz et al., 2021).
 
-## Finance Module
-* Currently, the finance module does not include direct climate change impacts.
 
 ## Land Module
 * The land module incorporates endogenous climate change impacts from sea level rise on agricultural land area.  
 * It includes climate change impacts on crop yields, with two options: based on climate change scenarios or endogenous temperature. 
 
-## Energy Module
-* The energy module incorporates endogenous impacts on hydropower potential, through changes in evapotranspiration.
-* Some climate change impacts on the energy system, such as those on non-renewable and renewable energy sources, potential capacities, energy infrastructures and changes in energy demand patterns, will be explored in the mid-term. 
 
-## Materials Module
-* Currently, the materials module does not include direct climate change impacts.
 
 # Further information
 In addition to the information provided, each module view can offer more detailed insights into outputs relevant for assessing variables indirectly influenced by climate change impacts. For instance, the society module may provide indicators of wellbeing and inequality, which can be affected by climate change impacts on the economic module.
