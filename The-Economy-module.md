@@ -1,4 +1,4 @@
-The documentation of the Economy Module of version v1.3 is found [here](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-Module-v1.3) 
+The documentation of the Economy Module of version v1.3 is found [here](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-Module-v1.3)   and [here](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Finance-Module-v1.3)
 
 1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#general-description)
 2. [Submodules](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#submodules)
