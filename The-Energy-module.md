@@ -32,13 +32,7 @@ The model comprises seven closely interrelated submodules:
 The outcomes of the energy module are primarily driven by the economic demand simulated by the Economy module considering restrictions from other parts of WILIAM (e.g., land-use). 
 
 
-The Energy module contains a submodule of Hidrogen, but it is a work-in-progress development. Once all modeled features are validated, the documentation will be completed and released as part of a new version of the model. Meanwhile, the H2 modelling for non-energy uses available in the release is intended for testing and validation purposes only. We strongly advise against using its outputs for research conclusions.
-
-
-
-
-
-
+The Energy module contains a submodule of Hidrogen, but it is a work-in-progress development. Once all modeled features are validated, the documentation will be completed and released as part of a new version of the model. Meanwhile, the H2 modelling for non-energy uses available in the release is intended for testing and validation purposes only. We strongly advise against using its outputs for research conclusions. For more details, cf. D4.1 and D4.2 of HYDRA.
 
 # Submodules
 ## End-use submodule
@@ -291,6 +285,8 @@ The most relevant outputs from the Energy module are as follows:
 * Capellán-Pérez, Iñigo, Ignacio de Blas, Jaime Nieto, Carlos De Castro, Luis Javier Miguel, Margarita Mediavilla, Óscar Carpintero, Paula Rodrigo, Fernando Frechoso, y Santiago Cáceres. «D4.1 MEDEAS Model and IOA implementation at global geographical level». Deliverable MEDEAS project, http://www.medeas.eu/deliverables. Barcelona, Spain: MEDEAS project, 30 de junio de 2017. https://www.medeas.eu/system/files/documentation/files/Deliverable%204.1%20%28D13%29_Global%20Model.pdf.
 * Capellán-Pérez, I., de Castro, C., & Miguel González, L. J. (2019). Dynamic Energy Return on Energy Investment (EROI) and material requirements in scenarios of global transition to renewable energies. Energy Strategy Reviews, 26, 100399. https://doi.org/https://doi.org/10.1016/j.esr.2019.100399
 * Capellán-Pérez, I., de Blas, I., Nieto, J., de Castro, C., Miguel, L. J., Carpintero, Ó., Mediavilla, M., Lobejón, L. F., Ferreras-Alonso, N., Rodrigo, P., Frechoso, F., & Álvarez-Antelo, D. (2020). MEDEAS: a new modeling framework integrating global biophysical and socioeconomic constraints. Energy & Environmental Science, 13(3), 986–1017. https://doi.org/10.1039/C9EE02627D
+* D4.1: Campos-Rodríguez, J.M., Capellán-Perez, I., Frechoso Escudero, F.A., Serna Bravo, P., Ferreras-Alonso, N., 2024. D4.1 – HYDRA-WILIAM: Report on the implementation progress of hydrogen WILIAM (Deliverable from HYDRA H2020 project (No. 101137758). Not public No. D4.1). HYDRA project.
+* D4.2: UVA, CARTIF, 2025 (forthcoming). D4.2 – HYDRA-WILIAM: Report on the implementation progress of hydrogen WILIAM (Deliverable from HYDRA H2020 project (No. 101137758) No. D4.2). HYDRA project.
 * de Blas, I., Miguel, L. J., & Capellán-Pérez, I. (2019). Modelling of sectoral energy demand through energy intensities in MEDEAS integrated assessment model. Energy Strategy Reviews, 26(September 2018), 100419. https://doi.org/10.1016/j.esr.2019.100419
 * de Castro, C., & Capellán-Pérez, I. (2020). Standard, Point of Use, and Extended Energy Return on Energy Invested (EROI) from Comprehensive Material Requirements of Present Global Wind, Solar, and Hydro Power Technologies. Energies 2020, Vol. 13, Page 3036, 13(12), 3036. https://doi.org/10.3390/EN13123036
 * Dupont, E., Koppelaar, R., & Jeanmart, H. (2018). Global available wind energy with physical and energy return on investment constraints. Applied Energy, 209(July 2017), 322–338. https://doi.org/10.1016/j.apenergy.2017.09.085
