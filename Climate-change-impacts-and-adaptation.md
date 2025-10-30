@@ -19,14 +19,16 @@ The climate module computes indicators of climate change:
 
 ## Demography Module
 * Currently, the demography module includes a feature linking CO2 emissions with life expectancy; however, these impacts have not been validated and are deactivated by default.
-* Effects of temperature change on mortality rates are modelled but are only partially validated and are deactivated by default..
+* Effects of heat stress and cold stress on mortality rates are modelled by using the damage functions developed by Bressler et al. (2021). Some modifications and assumptions are carried out to go from country level to WILIAM region leven when necessary. More information on this and on the validation of the functions is included in the Deliverable 4.3 of the NEVERMORE Project (upcoming, to be available [here](https://www.nevermore-horizon.eu/public-deliverables/). Since these impacts can significantly alter baseline trends and the underlying impact data are inherently uncertain, they are deactivated by default but can be enabled via the corresponding switch.
+
 
 ## Economy Module
-* Currently, the economy module incorporates endogenous climate change impacts on capital stock and labor productivity. However, these impacts are deactivated by default pending validation of their interrelationships with economic dynamics.
+
+* Currently, the economy module incorporates endogenous climate change impacts on capital stock and labor productivity. Since these impacts can significantly alter trends and the underlying impact data are inherently uncertain, they are deactivated by default but can be enabled via the corresponding switch.
+
 * Climate change impacts on capital stock are contingent upon regional temperature increases and encompass the effects of heat-related extreme weather events (such as heatwaves, droughts, and wildfires) on the destruction and depreciation of critical infrastructure. Data is based on Forzieri et al. (2018). These impacts are disaggregated regionally and by sector, with varying uncertainty levels reflecting differences in the climate models used for calibration.
-* Climate change impacts on labor productivity are linked to global temperature increases and encompass the decline in productivity resulting from heat stress and vector-borne diseases. Data is based on Roson & Sartori (2015). These impacts are disaggregated regionally and by sector. 
-* Efforts are underway to enhance the full validation of these impacts.
-* More information of the methodology followed to integrate these impacts is included in (López-Muñoz et al., 2021).
+
+* Climate change impacts on labor productivity are linked to global temperature increases and encompass the decline in productivity resulting from heat stress and vector-borne diseases. Data for vector-bone diseases is based on Roson & Sartori (2015). These impacts are disaggregated regionally. Heat stress impacts are estimated using a methodology that constructs damage functions by integrating climatic data from  [ISIMIP](https://www.isimip.org/) with impact data derived from various exposure-response functions widely used in the literature, which are the so-called Hothaps and ISO exposure-response functions (Orlov et al. 2020; García-León et al. 2021), which also account for different metabolic workloads across economic sectors. The results are different damage functions that can be activated depending on the level of damage and uncertainty scenario we want to implement. This can be controlled through the scenario_parameters excel file.More information of the methodology followed to integrate these impacts is included in López-Muñoz et al., 2021 and in the Deliverable 4.3 of the NEVERMORE Project (upcoming, to be available [here](https://www.nevermore-horizon.eu/public-deliverables/). A paper is also under development which will be cited here once it is published or under review. 
 
 
 ## Land Module
@@ -40,7 +42,19 @@ In addition to the information provided, each module view can offer more detaile
 Adaptation policies and measures have not been modelled so far, although it is also planned to integrate some of them in  the mid-term.
 
 # References
+
+* Bressler RD, Moore FC, Rennert K, Anthoff D (2021) Estimates of country level temperature-related mortality damage functions. Sci Rep 11:. https://doi.org/10.1038/s41598-021-99156-5
+
 * Forzieri, G., Bianchi, A., Silva, F. B. e, Marin Herrera, M. A., Leblois, A., Lavalle, C., Aerts, J. C. J. H., & Feyen, L. (2018). Escalating impacts of climate extremes on critical infrastructures in Europe. Global Environmental Change, 48, 97–107. https://doi.org/10.1016/j.gloenvcha.2017.11.007
+
+* García-León D, Casanueva A, Standardi G, et al (2021) Current and projected regional economic impacts of heatwaves in Europe. Nat Commun 12:5807. https://doi.org/10.1038/s41467-021-26050-z
+
+* Kjellstrom T, Gabrysch S, Lemke B, Dear K (2009) The ‘Hothaps’ programme for assessing climate change impacts on occupational health and productivity: an invitation to carry out field studies. Global Health Action 2:2082. https://doi.org/10.3402/gha.v2i0.2082
+
 * López-Muñoz, P., Capellán-Perez, Í., Carpintero, Ó., de Castro, C., Lobejón, L. F., Llases, L., Kratena, K., Sainz de Murieta, E., Arto, I., Morales, A., Markandya, A., Rueda, M., Cazcarro, I., Papagianni, S., & Hirtl. (2021). Endogenous climate change impacts and adaptation of the economic system. https://www.locomotion-h2020.eu/resources/main-project-reports/
 * Piontek, F., Drouet, L., Emmerling, J., Kompas, T., Méjean, A., Otto, C., Rising, J., Soergel, B., Taconet, N., & Tavoni, M. (2021). Integrated perspective on translating biophysical to economic impacts of climate change. Nature Climate Change, 11(7), Article 7. https://doi.org/10.1038/s41558-021-01065-y
+
+* Orlov A, Sillmann J, Aunan K, et al (2020) Economic costs of heat-induced reductions in worker productivity due to global warming. Global Environmental Change 63:102087. https://doi.org/10.1016/j.gloenvcha.2020.102087
+
+
 * Roson, R., & Sartori, M. (2015). Estimation of Climate Change Damage Functions for 140 Regions in the GTAP9 Database.
