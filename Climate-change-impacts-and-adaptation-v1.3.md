@@ -1,8 +1,10 @@
-1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#general-description)
+1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation-v1.3#general-description)
 
-2. [Further information](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#further-information)
 
-3. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#references)
+
+2. [Further information](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation-v1.3#further-information)
+
+3. [References](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation-v1.3#references)
 
 # General description
 The high level of interrelationships in WILIAM allows it to be a powerful tool for evaluating the impacts of climate change, both direct and indirect, as well as for assessing their causal chains. In contrast to methods commonly used in other IAMs, such as highly aggregated damage functions that directly affect macroeconomic variables like GDP (referred to as top-down approaches), WILIAM enables the implementation of climate change impacts in a bottom-up manner, i.e., impacts can affect different variables, differentiated by sector and region (Piontek et al., 2021). Ultimately, this approach allows for the observation of aggregate effects, such as GDP losses transmisted through diverse channels and causal chains.
