@@ -33,7 +33,7 @@ The climate module computes indicators of climate change:
 
 ## Land Module
 * The land module incorporates endogenous climate change impacts from sea level rise on agricultural land area.  
-* It includes climate change impacts on crop yields, with two options: based on climate change scenarios or endogenous temperature. 
+* It includes climate change impacts on crop yields based on the data of Waldhoff et. al., with two options: based on climate change scenarios or endogenous temperature. 
 
 
 
@@ -58,3 +58,5 @@ Adaptation policies and measures have not been modelled so far, although it is a
 
 
 * Roson, R., & Sartori, M. (2015). Estimation of Climate Change Damage Functions for 140 Regions in the GTAP9 Database.
+
+* Waldhoff ST, Wing IS, Edmonds J, Leng G, Zhang X. Future climate impacts on global agricultural yields over the 21st century. Environ Res Lett 2020;15:114010. https://doi.org/10.1088/1748-9326/abadcb.
