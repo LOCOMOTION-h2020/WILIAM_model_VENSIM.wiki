@@ -1,3 +1,5 @@
+Previous version of this page (WILIAM v1.3 version) is [herer](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation-v1.3).
+
 1. [General description](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#general-description)
 
 2. [Further information](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation#further-information)
