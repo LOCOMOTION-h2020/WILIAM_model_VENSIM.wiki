@@ -42,7 +42,7 @@ The documentation of the Economy Module of version v1.3 is found [here](https://
 
      * 3.6.2 [From energy to economy](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#from-energy-to-economy)
 
-4. The Finance Submodule
+4. [The Finance Submodule](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#the-finance-submodule)
 
 5. [Data sources](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Economy-module#data-sources)
 
