@@ -7,7 +7,7 @@
 
 # General description of WILIAM model
 
-WILIAM is a system dynamics policy-simulation model, descendent from the MEDEAS model (Capellán-Pérez et al., 2020), which is been developed to capture the socioeconomic implications of the energy transition(s) accounting for biophysical constraints. 
+WILIAM is a system dynamics policy-simulation model, descendent from the MEDEAS model (Capellán-Pérez et al., 2020), which is been developed to capture the socioeconomic implications of the energy transition(s) accounting for biophysical constraints. Its acronym stands for "Within Limits Integrated Assessment Model".
 
 The goal is to address some key limitations of the IAM field, such as: an often too simplistic representation of the economic processes; the absence of the social, material and financial dimensions; the assumption of very high (renewable and non-renewable) energy potentials; the neglect of metabolic implications of future energy investments (ie, EROI); address challenges of 100% renewables systems (notably variability RES); and capture main interactions between different dimensions.
 At the core of development motivation is also the possibility to simulate different sustainability strategies (Green Growth, Postgrowth, etc.) which has motivated the inclusion of conventional and heterogenous policies.
