@@ -7,6 +7,7 @@
 1. [The Materials module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Materials-module)
 1. [The Land module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Land-module)
 1. [The Climate module](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/The-Climate-module)
+1. [Environmental and Social indicators](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Environmental-and-Social-indicators)
 1. [Climate change impacts and adaptation](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Climate-change-impacts-and-adaptation)
 1. [Scenarios in WILIAM](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Scenarios-in-WILIAM)
 1. [Software and Interfaces of the WILIAM model](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/wiki/Softwares-and-Interfaces-of-the-WILIAM-model)
