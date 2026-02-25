@@ -52,6 +52,11 @@ Despite countless IAMs have been developed in the decades since the pioneering W
 
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/2d81b6cc-e15f-4ea3-9dd0-36eed693ffcf)
 
+## Resources
+* Geographical coverage:
+  - Regions definition: [WILIAM_regions.xlsx](https://github.com/user-attachments/files/25555737/regions.xlsx)
+  - GIS shapefiles: [WILIAM_regions_shapefiles.zip](https://github.com/user-attachments/files/25555722/regions_shapefiles.zip)
+
 # References
 * Barlas, Y. (1996). Formal aspects of model validity and validation in system dynamics. System Dynamics Review, 12(3), 183–210. https://doi.org/https://doi.org/10.1002/(SICI)1099-1727(199623)12:3<183::AID-SDR103>3.0.CO;2-4
 * Capellán-Pérez, I., de Blas, I., Nieto, J., de Castro, C., Miguel, L. J., Carpintero, Ó., Mediavilla, M., Lobejón, L. F., Ferreras-Alonso, N., Rodrigo, P., Frechoso, F., & Álvarez-Antelo, D. (2020). MEDEAS: a new modeling framework integrating global biophysical and socioeconomic constraints. Energy & Environmental Science, 13(3), 986–1017. https://doi.org/10.1039/C9EE02627D
