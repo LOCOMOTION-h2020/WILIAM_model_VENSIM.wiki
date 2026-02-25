@@ -54,7 +54,7 @@ Despite countless IAMs have been developed in the decades since the pioneering W
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/2d81b6cc-e15f-4ea3-9dd0-36eed693ffcf)
 
 # Resources
-* Geographical coverage:
+* Geographical coverage: The main 9 WILIAM regions are: EU27, UK, USMCA, Latin America (LATAM), China, India, Russia, East Asia and Oceanía (EASOC) and Rest of the World (LROW). In some modules the EU27 is disaggregated by EU member state.
   - Regions definition: [WILIAM_regions.xlsx](https://github.com/user-attachments/files/25555737/regions.xlsx)
   - GIS shapefiles: [WILIAM_regions_shapefiles.zip](https://github.com/user-attachments/files/25555722/regions_shapefiles.zip)
 
