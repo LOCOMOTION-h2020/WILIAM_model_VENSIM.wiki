@@ -15,16 +15,16 @@ The climate module computes indicators of climate change:
 * Efforts are underway to improve the modelling of the tipping points and other climate phenomena such as extreme weather events.
 
 ## Society Module
-* Currently, the society module does not include direct climate change impacts.
+Currently, the society module does not include direct climate change impacts.
 
 ## Demography Module
-* Currently, the demography module includes a feature linking CO2 emissions with life expectancy; however, these impacts have not been validated and are deactivated by default.
-* Effects of heat stress and cold stress on mortality rates are modelled by using the damage functions developed by Bressler et al. (2021). Some modifications and assumptions are carried out to go from country level to WILIAM region leven when necessary. More information on this and on the validation of the functions is included in the Deliverable 4.3 of the NEVERMORE Project (upcoming, to be available [here](https://www.nevermore-horizon.eu/public-deliverables/). Since these impacts can significantly alter baseline trends and the underlying impact data are inherently uncertain, they are deactivated by default but can be enabled via the corresponding switch.
+Currently, the demography module includes a feature linking CO2 emissions with life expectancy; however, these impacts have not been validated and are deactivated by default.
 
+Effects of heat stress and cold stress on mortality rates are modelled by using the damage functions developed by Bressler et al. (2021). Some modifications and assumptions are carried out to go from country level to WILIAM region leven when necessary. More information on this and on the validation of the functions is included in the Deliverable 4.3 of the NEVERMORE Project (upcoming, to be available [here](https://www.nevermore-horizon.eu/public-deliverables/). Since these impacts can significantly alter baseline trends and the underlying impact data are inherently uncertain, they are deactivated by default but can be enabled via the corresponding switch.
 
 ## Economy Module
 
-* Currently, the economy module incorporates endogenous climate change impacts on capital stock and labor productivity. Since these impacts can significantly alter trends and the underlying impact data are inherently uncertain, they are deactivated by default but can be enabled via the corresponding switch.
+Currently, the economy module incorporates endogenous climate change impacts on capital stock and labor productivity. Since these impacts can significantly alter trends and the underlying impact data are inherently uncertain, they are deactivated by default but can be enabled via the corresponding switch:
 
 * Climate change impacts on capital stock are contingent upon regional temperature increases and encompass the effects of heat-related extreme weather events (such as heatwaves, droughts, and wildfires) on the destruction and depreciation of critical infrastructure. Data is based on Forzieri et al. (2018). These impacts are disaggregated regionally and by sector, with varying uncertainty levels reflecting differences in the climate models used for calibration.
 
