@@ -52,7 +52,7 @@ Despite countless IAMs have been developed in the decades since the pioneering W
 
 ![imagen](https://github.com/LOCOMOTION-h2020/WILIAM_model_VENSIM/assets/152373145/2d81b6cc-e15f-4ea3-9dd0-36eed693ffcf)
 
-## Resources
+# Resources
 * Geographical coverage:
   - Regions definition: [WILIAM_regions.xlsx](https://github.com/user-attachments/files/25555737/regions.xlsx)
   - GIS shapefiles: [WILIAM_regions_shapefiles.zip](https://github.com/user-attachments/files/25555722/regions_shapefiles.zip)
