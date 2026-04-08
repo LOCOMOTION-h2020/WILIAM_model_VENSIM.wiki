@@ -3,7 +3,7 @@ _(Draft. New page created for v1.4)_
 Environmental and social indicators can be found acoss the model in different modules. Here we focus particularly on the modelling of indicators and/or proxies of **planetary boundaries** and **SDGs**.
 
 # Planetary boundaries
-<img width="1963" alt="imagen" src="https://github.com/user-attachments/assets/cbbc0d3d-57d5-4cdb-a8aa-e8d57c6f1e38" />
+_work-in-progress_
 
 # SDGs
 For details cf. D5.8 IAM-COMPACT.
