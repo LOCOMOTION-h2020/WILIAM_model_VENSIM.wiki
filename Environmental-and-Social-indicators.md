@@ -15,11 +15,11 @@ _1) Nutrient emissions_
 
 Nutrient emissions are modelled separately for nitrogen and phosphorus using equivalent system structures. Three primary sources are considered: agricultural leaching, domestic wastewater, and industrial wastewater.
 
-> **Agricultural emissions** are computed as a function of cropland area and nutrient-specific leaching factors. To distinguish between industrial and non-industrial agriculture, a reduced leaching intensity is assumed for non-industrial areas (20% of industrial levels). Initial leaching coefficients are derived from ANEMI (based on FAO, 1996), and rescaled to ensure consistency with WILIAM cropland definitions.
+* **Agricultural emissions** are computed as a function of cropland area and nutrient-specific leaching factors. To distinguish between industrial and non-industrial agriculture, a reduced leaching intensity is assumed for non-industrial areas (20% of industrial levels). Initial leaching coefficients are derived from ANEMI (based on FAO, 1996), and rescaled to ensure consistency with WILIAM cropland definitions.
 
-> **Domestic wastewater emissions** are calculated using pollutant concentrations and treatment efficiencies following ANEMI parameterisation (Henze and Comeau, 2003). Emissions depend on the volume of untreated and treated wastewater.
+* **Domestic wastewater emissions** are calculated using pollutant concentrations and treatment efficiencies following ANEMI parameterisation (Henze and Comeau, 2003). Emissions depend on the volume of untreated and treated wastewater.
 
-> **Industrial wastewater emissions** follow an analogous structure, with distinct parameter values. In this case, water withdrawal is endogenised as a function of total population, while consumption depends on a population-weighted global GDP per capita. Additionally, **water stress** is included to support the wastewater treatment module.
+* **Industrial wastewater emissions** follow an analogous structure, with distinct parameter values. In this case, water withdrawal is endogenised as a function of total population, while consumption depends on a population-weighted global GDP per capita. Additionally, **water stress** is included to support the wastewater treatment module.
 
 The aggregated outputs of this component are total nitrogen and phosphorus emissions to surface waters, which serve as inputs to the biogeochemical representation.
 
