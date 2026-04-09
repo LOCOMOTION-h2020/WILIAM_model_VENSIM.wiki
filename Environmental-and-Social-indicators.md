@@ -6,6 +6,7 @@ Environmental and social indicators can be found acoss the model in different mo
 _work-in-progress_
 
 <img width="1498" alt="imagen" src="https://github.com/user-attachments/assets/71e38da9-6235-44f9-b2b9-55ee89b41755" />
+
 **Biogeochemical cycles**
 
 **Stratospheric Ozone Depletion**
