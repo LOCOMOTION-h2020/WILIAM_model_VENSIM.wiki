@@ -23,6 +23,13 @@ Nutrient emissions are modelled separately for nitrogen and phosphorus using equ
 
 The aggregated outputs of this component are total nitrogen and phosphorus emissions to surface waters, which serve as inputs to the biogeochemical representation.
 
+_2) Biogeochemical Cycles and PB Indicators_
+
+Due to structural constraints related to WILIAM’s temporal resolution, the full stock–flow representation of N and P cycles (as implemented in ANEMI) is not directly reproduced. Instead, the model focuses on capturing the relevant flows required to compute planetary boundary indicators.
+
+* For **nitrogen**, the PB control variable is defined as **total anthropogenic fixation**, combining atmospheric fixation and wastewater-related inputs.
+* For **phosphorus**, the PB control variable corresponds to the **flux from coastal waters to the open ocean** (Steffen et al., 2015).
+
 **Stratospheric Ozone Depletion**
 
 # SDGs
