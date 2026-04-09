@@ -5,7 +5,7 @@ Environmental and social indicators can be found acoss the model in different mo
 # Planetary boundaries
 _work-in-progress_
 
-<img width="1496" height="429" alt="imagen" src="https://github.com/user-attachments/assets/12ca0be5-eb25-414d-a701-27ede30851d3" />
+<img height="429" alt="imagen" src="https://github.com/user-attachments/assets/12ca0be5-eb25-414d-a701-27ede30851d3" />
 
 # SDGs
 For details cf. D5.8 IAM-COMPACT.
