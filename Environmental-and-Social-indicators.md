@@ -30,6 +30,11 @@ Due to structural constraints related to WILIAM’s temporal resolution, the ful
 * For **nitrogen**, the PB control variable is defined as **total anthropogenic fixation**, combining atmospheric fixation and wastewater-related inputs.
 * For **phosphorus**, the PB control variable corresponds to the **flux from coastal waters to the open ocean** (Steffen et al., 2015).
 
+> **References**: FAO (1996). Control of water pollution from agriculture. FAO Irrigation and Drainage Paper No. 55. Food and Agriculture Organization of the United Nations. Available at: http://www.fao.org/docrep/w2598e/w2598e00.htm
+Henze, M., & Comeau, Y. (2008). Wastewater characterization. In: Henze, M., van Loosdrecht, M.C.M., Ekama, G.A., & Brdjanovic, D. (eds.), Biological Wastewater Treatment: Principles, Modelling and Design. IWA Publishing. https://doi.org/10.2166/9781780401867
+Turner, G. M., Larsen, K. A., & Lucas, A. (2016). The ANEMI Model: Description and Policy Applications. (Model documentation/report).
+Steffen, W., Richardson, K., Rockström, J., et al. (2015). Planetary boundaries: Guiding human development on a changing planet. Science, 347(6223), 1259855. https://doi.org/10.1126/science.1259855
+
 **Stratospheric Ozone Depletion**
 
 # SDGs
