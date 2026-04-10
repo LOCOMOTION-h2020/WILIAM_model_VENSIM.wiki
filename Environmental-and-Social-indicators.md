@@ -37,6 +37,12 @@ Due to structural constraints related to WILIAM’s temporal resolution, the ful
 * Steffen, W., Richardson, K., Rockström, J., et al. (2015). Planetary boundaries: Guiding human development on a changing planet. Science, 347(6223), 1259855. https://doi.org/10.1126/science.1259855
 
 **Stratospheric Ozone Depletion**
+The representation of stratospheric ozone depletion in WILIAM uses Equivalent Effective Stratospheric Chlorine (EESC) as the core indicator, which quantifies the combined ozone-depleting potential of chlorine- and bromine-containing substances in the stratosphere. The control threshold is defined as: EESC < 3 ppb.
+
+EESC is computed as a weighted aggregation of the atmospheric concentrations of individual ODSs, accounting for their chemical composition and ozone depletion efficiency. The formulation follows established approaches (Daniel & Velders, 2010; Engel et al., 2018): EESC=i∑​Ci​⋅ri​⋅(nCl,i​+α⋅nBr,i​),
+where C𝑖 is the concentration (mixing ratio) of substance 𝑖, r is the fractional release, 𝑛Cl and 𝑛Br are the number of chlorine and bromine atoms, and α represents the the relative ozone depletion efficiency of bromine compared to chlorine (typically ≈60).
+
+The set of substances includes major chlorofluorocarbons (CFCs), hydrochlorofluorocarbons (HCFCs), halons, and other halogenated compounds. Parameter values are sourced from WMO assessments and related literature. All parameters are defined assuming a mean stratospheric age of air of approximately three years, consistent with standard atmospheric chemistry modelling practices.
 
 # SDGs
 For details cf. D5.8 IAM-COMPACT.
