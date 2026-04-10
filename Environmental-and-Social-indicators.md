@@ -3,8 +3,7 @@ _(Draft. New page created for v1.4)_
 Environmental and social indicators can be found acoss the model in different modules. Here we focus particularly on the modelling of indicators and/or proxies of **planetary boundaries** and **SDGs**.
 
 # Planetary boundaries
-_work-in-progress_
-
+See below the status of the PBs in the model:
 <img width="1499" alt="imagen" src="https://github.com/user-attachments/assets/b2124041-b902-49de-b21f-c3e1a4ef6265" />
 
 ## **Biogeochemical cycles**
