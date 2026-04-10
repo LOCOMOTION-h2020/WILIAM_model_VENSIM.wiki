@@ -47,6 +47,12 @@ where C𝑖 is the concentration (mixing ratio) of substance 𝑖, r is the frac
 
 The set of substances includes major chlorofluorocarbons (CFCs), hydrochlorofluorocarbons (HCFCs), halons, and other halogenated compounds. Parameter values are sourced from WMO assessments and related literature. All parameters are defined assuming a mean stratospheric age of air of approximately three years, consistent with standard atmospheric chemistry modelling practices.
 
+> **References**:
+* Daniel, J. S., & Velders, G. J. M. (2010). A focus on information and options for policymakers. In: Scientific Assessment of Ozone Depletion. World Meteorological Organization.
+* Engel, A., Rigby, M., Burkholder, J. B., et al. (2018). Update on Ozone-Depleting Substances (ODSs) and other gases of interest to the Montreal Protocol. Scientific Assessment of Ozone Depletion: 2018. DOI: https://doi.org/10.1594/PANGAEA.895223
+* World Meteorological Organization (WMO) (2022). Scientific Assessment of Ozone Depletion: 2022. DOI: https://doi.org/10.18356/9789210011849
+* Velders, G. J. M., Andersen, S. O., Daniel, J. S., Fahey, D. W., & McFarland, M. (2007). The importance of the Montreal Protocol in protecting climate. Proceedings of the National Academy of Sciences, 104(12), 4814–4819. DOI: https://doi.org/10.1073/pnas.0610328104
+
 # SDGs
 For details cf. D5.8 IAM-COMPACT.
 
