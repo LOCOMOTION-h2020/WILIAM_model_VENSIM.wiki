@@ -7,7 +7,7 @@ _work-in-progress_
 
 <img width="1498" alt="imagen" src="https://github.com/user-attachments/assets/71e38da9-6235-44f9-b2b9-55ee89b41755" />
 
-**Biogeochemical cycles**
+## **Biogeochemical cycles**
 
 The representation of nitrogen (N) and phosphorus (P) dynamics in WILIAM builds on the structure of the ANEMI model, adapting it to the model’s spatial resolution and internal consistency requirements. The implementation is organised into two main components: (i) nutrient emissions to surface water systems, and (ii) the representation of planetary boundary (PB) control variables for N and P.
 
@@ -36,7 +36,8 @@ Due to structural constraints related to WILIAM’s temporal resolution, the ful
 * Turner, G. M., Larsen, K. A., & Lucas, A. (2016). The ANEMI Model: Description and Policy Applications. (Model documentation/report).
 * Steffen, W., Richardson, K., Rockström, J., et al. (2015). Planetary boundaries: Guiding human development on a changing planet. Science, 347(6223), 1259855. https://doi.org/10.1126/science.1259855
 
-**Stratospheric Ozone Depletion**
+## **Stratospheric Ozone Depletion**
+
 The representation of stratospheric ozone depletion in WILIAM uses Equivalent Effective Stratospheric Chlorine (EESC) as the core indicator, which quantifies the combined ozone-depleting potential of chlorine- and bromine-containing substances in the stratosphere. The control threshold is defined as: EESC < 3 ppb.
 
 EESC is computed as a weighted aggregation of the atmospheric concentrations of individual ODSs, accounting for their chemical composition and ozone depletion efficiency. The formulation follows established approaches (Daniel & Velders, 2010; Engel et al., 2018):
