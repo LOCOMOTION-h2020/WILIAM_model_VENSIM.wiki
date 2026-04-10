@@ -42,6 +42,7 @@ The representation of stratospheric ozone depletion in WILIAM uses Equivalent Ef
 EESC is computed as a weighted aggregation of the atmospheric concentrations of individual ODSs, accounting for their chemical composition and ozone depletion efficiency. The formulation follows established approaches (Daniel & Velders, 2010; Engel et al., 2018):
  
 EESC=i∑​Ci​⋅ri​⋅(nCl,i​+α⋅nBr,i​),
+
 where C𝑖 is the concentration (mixing ratio) of substance 𝑖, r is the fractional release, 𝑛Cl and 𝑛Br are the number of chlorine and bromine atoms, and α represents the the relative ozone depletion efficiency of bromine compared to chlorine (typically ≈60).
 
 The set of substances includes major chlorofluorocarbons (CFCs), hydrochlorofluorocarbons (HCFCs), halons, and other halogenated compounds. Parameter values are sourced from WMO assessments and related literature. All parameters are defined assuming a mean stratospheric age of air of approximately three years, consistent with standard atmospheric chemistry modelling practices.
