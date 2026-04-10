@@ -39,7 +39,8 @@ Due to structural constraints related to WILIAM’s temporal resolution, the ful
 **Stratospheric Ozone Depletion**
 The representation of stratospheric ozone depletion in WILIAM uses Equivalent Effective Stratospheric Chlorine (EESC) as the core indicator, which quantifies the combined ozone-depleting potential of chlorine- and bromine-containing substances in the stratosphere. The control threshold is defined as: EESC < 3 ppb.
 
-EESC is computed as a weighted aggregation of the atmospheric concentrations of individual ODSs, accounting for their chemical composition and ozone depletion efficiency. The formulation follows established approaches (Daniel & Velders, 2010; Engel et al., 2018): 
+EESC is computed as a weighted aggregation of the atmospheric concentrations of individual ODSs, accounting for their chemical composition and ozone depletion efficiency. The formulation follows established approaches (Daniel & Velders, 2010; Engel et al., 2018):
+ 
 EESC=i∑​Ci​⋅ri​⋅(nCl,i​+α⋅nBr,i​),
 where C𝑖 is the concentration (mixing ratio) of substance 𝑖, r is the fractional release, 𝑛Cl and 𝑛Br are the number of chlorine and bromine atoms, and α represents the the relative ozone depletion efficiency of bromine compared to chlorine (typically ≈60).
 
