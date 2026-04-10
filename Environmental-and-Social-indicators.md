@@ -5,7 +5,7 @@ Environmental and social indicators can be found acoss the model in different mo
 # Planetary boundaries
 _work-in-progress_
 
-<img width="1498" alt="imagen" src="https://github.com/user-attachments/assets/71e38da9-6235-44f9-b2b9-55ee89b41755" />
+<img width="1499" alt="imagen" src="https://github.com/user-attachments/assets/b2124041-b902-49de-b21f-c3e1a4ef6265" />
 
 ## **Biogeochemical cycles**
 
