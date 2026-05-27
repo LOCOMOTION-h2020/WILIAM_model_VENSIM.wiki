@@ -3,8 +3,6 @@ Find below a list of publications using the WILIAM model:
 # 2025
 * Mediavilla, Margarita, Mohamed Lifi, Noelia Ferreras-Alonso, Luis Javier Miguel, y Ignacio de Blas. «Analysis of the competition between land, energy and food using the TERRA module of WILIAM System Dynamics IAM». Renewable and Sustainable Energy Reviews 216 (1 de julio de 2025): 115651. https://doi.org/10.1016/j.rser.2025.115651.
 
-* Campos-Rodríguez, J. M., Capellán-Pérez, Í., Parrado-Hernando, G., & Frechoso, F. A. (2025). [From grey to “green”: Modelling the non-energy uses of hydrogen for the EU energy transition](https://doi.org/10.1016/j.apenergy.2025.126325). Applied Energy, 397, 126325. https://doi.org/10.1016/j.apenergy.2025.126325
-
 * Álvarez-Antelo, D., López-Muñoz, P., Llases, L., Lauer, A. 2025. [Towards a sustainable mobility lifestyle: Exploring the flight to rail shift through model-based behavioural change scenarios](https://www.sciencedirect.com/science/article/pii/S0921800924003951?via%3Dihub). Ecological Economics, Volume 230, April 2025, 108498. https://doi.org/10.1016/j.ecolecon.2024.108498
 
 # 2024
