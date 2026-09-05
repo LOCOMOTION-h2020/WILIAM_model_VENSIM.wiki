@@ -56,6 +56,9 @@ The set of substances includes major chlorofluorocarbons (CFCs), hydrochlorofluo
 # SDGs
 For details cf. D5.8 IAM-COMPACT.
 
+# Pollutants
+An unvalidated and non-operational implementation of pollutants (VOC, NOx, and CO) is available in v1.4. A properly functioning model version of these pollutants is planned for the next release.
+
 **References**
 
 * Capellán-Pérez, Iñigo, Ignacio de Blas, Jaime Nieto, et al. «MEDEAS: A New Modeling Framework Integrating Global Biophysical and Socioeconomic Constraints». Energy & Environmental Science 13 (febrero de 2020): 986-1017. https://doi.org/10.1039/C9EE02627D.
