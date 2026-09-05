@@ -32,7 +32,7 @@ The model comprises seven closely interrelated submodules:
 The outcomes of the energy module are primarily driven by the economic demand simulated by the Economy module considering restrictions from other parts of WILIAM (e.g., land-use). 
 
 
-The Energy module contains a submodule of Hidrogen, but it is a work-in-progress development. Once all modeled features are validated, the documentation will be completed and released as part of a new version of the model. Meanwhile, the H2 modelling for non-energy uses available in the release is intended for testing and validation purposes only. We strongly advise against using its outputs for research conclusions. For more details, cf. D4.1 and D4.2 of HYDRA.
+The Energy module contains a submodule of Hydrogen, but it is a work-in-progress development. Once all modeled features are validated, the documentation will be completed and released as part of a new version of the model. Meanwhile, the H2 modelling for non-energy uses, H2 supply chain technologies, materials and related EROI available in the release are not operational and their inclusion is intended only for testing purposes. We strongly advise against using its outputs for research conclusions. For more details, cf. D4.1 and D4.2 of HYDRA.
 
 # Submodules
 ## End-use submodule
