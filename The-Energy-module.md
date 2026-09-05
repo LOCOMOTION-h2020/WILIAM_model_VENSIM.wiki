@@ -50,7 +50,7 @@ In the WILIAM model, the future energy demand is modelled combining these approa
 
 Figure: Internal connections of the households’ transport submodule.
 
-(ii.c) The final energy demand of the hydrogen industrial sector is modelled using a bottom-up approach from the energy/material/economic requirements from different sub-modules. Industrial uses of hydrogen include refining liquids (oil and biodiesel), ammonia and methanol production and steel production. Intensities have been calibrated to determine the amount of hydrogen required for each of the hydrogen demanding sectors. This calibration has been done on the basis of historical data or typical operating parameters, physical limits of the process, etc. justified in the literature.
+(ii.c) The final energy demand of the hydrogen industrial sector is modelled using a bottom-up approach from the energy/material/economic requirements from different sub-modules. Industrial uses of hydrogen include refining liquids (oil and biodiesel), ammonia and methanol production and steel production. Intensities have been calibrated to determine the amount of hydrogen required for each of the hydrogen demanding sectors. This calibration has been done on the basis of historical data or typical operating parameters, physical limits of the process, etc. justified in the literature. As this modeling has not yet been finalized, it is included in this release only for testing and further development—as indicated below—and should not be used to report WILIAM outputs.
 
 *1-Including non-energetic use of fossil fuels
 
